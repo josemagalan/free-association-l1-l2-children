@@ -1,0 +1,6 @@
+dimension,n,acuerdo,kappa
+sig_n1,300,0.823,0.672
+sig_n2,300,0.713,0.623
+forma,300,0.98,0.905
+interlingue,300,0.993,0.0
+estado_lexico,300,0.943,0.678

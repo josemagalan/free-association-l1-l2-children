@@ -1,0 +1,50 @@
+pair_id,lengua,estimulo,respuesta,sig_n1,sig_n2,duda,motivo,votos_llm,grupo,patron_antes,en_desacuerdo
+P67bdc646,es,Corto,algo,SIN,atributo,1,algo corto; Corto como adjetivo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pab12fb04,es,Decidir,algo,SIN,colocacion,0,decidir algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P7f60dab6,es,Decir,algo,SIN,colocacion,0,decir algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pb1639804,es,Dejar,algo,SIN,colocacion,0,dejar algo,OTR/sin_relacion | SIN/tematica | OTR/sin_relacion,resto,,sig_n1
+P3a65ec1e,es,Extrañar,algo,SIN,colocacion,0,extrañar algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P11559af8,es,Hecho,algo,SIN,colocacion,1,hecho algo / algo hecho,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P77690dd7,es,Intentar,algo,SIN,colocacion,0,intentar algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P7cb5b306,es,Mantener,algo,SIN,colocacion,0,mantener algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P2504118a,es,Mirar,algo,SIN,colocacion,0,mirar algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P6694567c,es,Odiar,algo,SIN,colocacion,0,odiar algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P548cf35a,es,Pensar,algo,SIN,colocacion,0,pensar algo,OTR/sin_relacion | OTR/sin_relacion | SIN/tematica,resto,,sig_n1
+P1e2df5b7,es,Plano,algo,SIN,atributo,0,algo plano,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P2bce0ee9,es,Tirar,algo,SIN,colocacion,0,tirar algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pc8c17df8,es,Unir,algo,SIN,colocacion,0,unir algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pf8f3809f,es,Ver,algo,SIN,colocacion,0,ver algo,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pd93a7cfe,es,Ayudar,alguien,SIN,colocacion,0,ayudar a alguien,SIN/colocacion | SIN/tematica | SIN/tematica,unanime,,
+P7f9b380e,es,Conocer,alguien,SIN,colocacion,0,conocer a alguien,OTR/sin_relacion | SIN/tematica | SIN/colocacion,resto,,sig_n1
+Pa66a1276,es,Encontrar,alguien,SIN,colocacion,0,encontrar a alguien,SIN/tematica | SIN/tematica | SIN/colocacion,unanime,,
+Pb7eb5c9a,es,Extrañar,alguien,SIN,colocacion,0,extrañar a alguien,OTR/sin_relacion | SIN/tematica | SIN/tematica,resto,,sig_n1
+P0b0fb3b1,es,Fuerte,alguien,SIN,atributo,0,alguien fuerte,OTR/sin_relacion | OTR/sin_relacion | SIN/atributo,resto,,sig_n1
+P240c9af7,es,Malo,alguien,SIN,atributo,0,alguien malo,OTR/sin_relacion | SIN/atributo | SIN/atributo,muestra_piloto,SIN/atributo,sig_n1
+P5552ea86,es,Mirar,alguien,SIN,colocacion,0,mirar a alguien,SIN/tematica | SIN/tematica | SIN/tematica,unanime,,
+P67e73114,es,Costar,cosa,SIN,colocacion,1,costar una cosa,OTR/sin_relacion | SIN/tematica | OTR/sin_relacion,resto,,"sig_n1,forma"
+Pb5990a0c,es,Decir,cosa,SIN,colocacion,0,decir una cosa,OTR/sin_relacion | SIN/tematica | SIN/tematica,resto,,sig_n1
+P73c0933f,es,Modo,cosa,OTR,sin_relacion,0,no forman expresión,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+Pab13bd4d,es,Palabra,cosa,OTR,sin_relacion,1,no forman expresión,PAR/hiper_hipo | OTR/sin_relacion | OTR/sin_relacion,resto,,sig_n1
+P13ab5c44,es,Pequeño,cosa,SIN,atributo,0,cosa pequeña,SIN/atributo | SIN/atributo | SIN/atributo,unanime,,
+P31912adb,es,Principal,cosa,SIN,atributo,0,cosa principal,SIN/colocacion | SIN/atributo | SIN/atributo,unanime,SIN/atributo,
+P6ff9c7cd,es,Ajustar,cosas,SIN,colocacion,0,ajustar cosas,OTR/sin_relacion | SIN/tematica | SIN/tematica,resto,,sig_n1
+Peb9e5ef3,es,Encontrar,cosas,SIN,colocacion,0,encontrar cosas,SIN/tematica | SIN/tematica | SIN/tematica,unanime,,
+P4bd3ff18,es,Estilo,cosas,OTR,sin_relacion,0,no forman expresión,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P8a6d864d,es,Intentar,cosas,SIN,colocacion,0,intentar cosas,OTR/sin_relacion | SIN/colocacion | SIN/colocacion,resto,,sig_n1
+P306d2df4,es,Lleno,cosas,SIN,atributo,0,lleno de cosas,SIN/tematica | SIN/tematica | SIN/colocacion,unanime,,
+Pdb6ffaa3,es,Unir,cosas,SIN,colocacion,0,unir cosas,SIN/tematica | SIN/tematica | SIN/tematica,unanime,,
+P2b4ae5de,es,Sentir,nada,SIN,colocacion,0,no sentir nada,SIN/colocacion | SIN/tematica | SIN/colocacion,unanime,,
+Pf8743a7c,es,Simple,nada,SIN,atributo,1,nada simple,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P4927ec41,es,Ver,nada,SIN,colocacion,0,no ver nada,SIN/colocacion | SIN/colocacion | SIN/colocacion,unanime,,
+P0d86b133,en,Decide,something,SIN,colocacion,0,decide something,OTR/sin_relacion | SIN/tematica | OTR/sin_relacion,muestra_piloto,SIN/,sig_n1
+P8fd414ab,en,Find,something,SIN,colocacion,0,find something,SIN/colocacion | SIN/colocacion | SIN/colocacion,unanime,,
+P5b2031f3,en,Know,something,SIN,colocacion,0,know something,SIN/colocacion | OTR/sin_relacion | OTR/sin_relacion,muestra_extra,SIN/,sig_n1
+P9a7c00df,en,See,something,SIN,colocacion,0,see something,SIN/colocacion | SIN/tematica | SIN/tematica,unanime,SIN/,
+P50817eaa,en,Big,thing,SIN,atributo,0,big thing,SIN/atributo | SIN/atributo | SIN/atributo,unanime,,
+Pfe9f8f14,en,Green,thing,SIN,atributo,0,green thing,SIN/atributo | SIN/atributo | SIN/atributo,unanime,,
+P874bbc6a,en,Mean,thing,SIN,atributo,1,mean thing (mean = malo) o mean the thing,OTR/sin_relacion | OTR/sin_relacion | SIN/colocacion,resto,,sig_n1
+Pc3931f50,en,Verb,thing,OTR,sin_relacion,0,no forman expresión,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P37dda587,en,Word,thing,OTR,sin_relacion,0,no forman expresión,OTR/sin_relacion | OTR/sin_relacion | OTR/sin_relacion,unanime,,
+P005f9da1,en,Map,things,OTR,sin_relacion,1,Map como nombre; no forman expresión,OTR/sin_relacion | SIN/tematica | SIN/tematica,resto,,sig_n1
+P7d979eff,en,Say,things,SIN,colocacion,0,say things,SIN/colocacion | SIN/tematica | SIN/colocacion,unanime,,
+Pcd003e76,en,See,things,SIN,colocacion,0,see things,OTR/sin_relacion | SIN/tematica | OTR/sin_relacion,muestra_extra,SIN/colocacion,sig_n1
