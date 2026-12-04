@@ -1,0 +1,11 @@
+# R setup of the published RQ2 run: Ubuntu 24.04 packages R 4.3.3, lme4 1.1-35.1, Matrix 1.6-5, ggplot2 3.4.4.
+# (The conda-forge build of the same versions does not converge identically for one of the models.)
+#   docker build -f Dockerfile.rq2 -t libreasoc-rq2 .
+#   docker run --rm -v "$PWD":/repo -w /repo libreasoc-rq2 \
+#       Rscript --vanilla analysis/rq2/21_rq2_modelos.R desc prin sens marg expl sens9
+# then, in the main environment: python analysis/rq2/22_rq2_paper.py
+FROM ubuntu:24.04
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+        r-base-core r-cran-lme4 r-cran-ggplot2 \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /repo

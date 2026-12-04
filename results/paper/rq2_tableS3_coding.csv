@@ -1,0 +1,14 @@
+Step,Pairs,Result
+Unique cue–response pairs,4745,
+Unanimous on all main dimensions (three LLMs),3717,78.3%
+Unanimous pairs in the validation sample (final label = human standard),151,
+Non-unanimous pairs,1028,
+Non-unanimous pairs in the validation sample (final label = human standard),148,
+Non-unanimous pairs reviewed by two coders (choice among anonymised LLM labels or own code),869,
+Non-unanimous pairs decided by the generic-response rule alone,11,
+"Agreement between reviewers on shared disagreements, meaning level 1",48,52.1%; κ = 0.22
+"Blind human validation sample: agreement between coders, meaning level 1",300,82.3%; κ = 0.67
+"Blind human validation sample: agreement between coders, form",300,98.0%; κ = 0.91
+"Accuracy of the LLM meaning label (level 1) against the human standard, three LLMs agree on it",167,95.8%
+"Accuracy of the LLM meaning label (level 1) against the human standard, two of three agree",132,65.2%
+"Generic responses coded by rule (e.g., *decide → something*)",49,

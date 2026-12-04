@@ -1,0 +1,7 @@
+"resultado","contraste","chisq","gl","p","problemas_reducidos","p_holm"
+"A1","lengua_x_curso",0.881847,1,0.347696,"",1
+"A1","lengua",42.8738,1,5.83873e-11,"",1.75162e-10
+"A2","lengua_x_curso",0.0724197,1,0.787846,"",1
+"A2","lengua",22.1213,1,2.55958e-06,"",5.11915e-06
+"A3","lengua_x_curso",0.734476,1,0.391436,"",1
+"A3","lengua",7.11389,1,0.0076489,"",0.0076489

@@ -1,0 +1,23 @@
+Analysis,Outcome / subset,Term,OR [95% CI],p (Wald)
+E1 Language × English response rate of the concept (z),No meaning relation,Language (EN vs ES),"4.45 [3.23, 6.13]",p < .001
+E1 Language × English response rate of the concept (z),No meaning relation,Response rate (z),"0.60 [0.48, 0.75]",p < .001
+E1 Language × English response rate of the concept (z),No meaning relation,Language × response rate,"0.55 [0.42, 0.73]",p < .001
+E2 Language × polysemous English cue,No meaning relation,Language (EN vs ES),"3.74 [2.57, 5.43]",p < .001
+E2 Language × polysemous English cue,No meaning relation,Polysemous,"0.96 [0.53, 1.71]",p = .882
+E2 Language × polysemous English cue,No meaning relation,Language × polysemous,"1.05 [0.54, 2.06]",p = .878
+E1 Language × English response rate of the concept (z),Paradigmatic,Language (EN vs ES),"0.38 [0.26, 0.55]",p < .001
+E1 Language × English response rate of the concept (z),Paradigmatic,Response rate (z),"1.01 [0.82, 1.25]",p = .900
+E1 Language × English response rate of the concept (z),Paradigmatic,Language × response rate,"1.52 [1.06, 2.16]",p = .021
+E2 Language × polysemous English cue,Paradigmatic,Language (EN vs ES),"0.35 [0.24, 0.52]",p < .001
+E2 Language × polysemous English cue,Paradigmatic,Polysemous,"0.95 [0.57, 1.58]",p = .844
+E2 Language × polysemous English cue,Paradigmatic,Language × polysemous,"2.46 [1.25, 4.84]",p = .009
+E3 Form subtypes,Phonological-orthographic form,Language (EN vs ES),"6.21 [3.97, 9.72]",p < .001
+E3 Form subtypes,Phonological-orthographic form,Grade,"0.76 [0.45, 1.29]",p = .314
+E3 Form subtypes,Phonological-orthographic form,Language × grade,"0.94 [0.55, 1.62]",p = .837
+E3 Form subtypes,Morphological form,Language (EN vs ES),"1.21 [0.97, 1.51]",p = .085
+E3 Form subtypes,Morphological form,Grade,"0.85 [0.62, 1.18]",p = .340
+E3 Form subtypes,Morphological form,Language × grade,"1.24 [0.95, 1.61]",p = .112
+"E4 Grade as a factor (4th = reference), no meaning relation",Spanish,5th vs 4th,"0.89 [0.53, 1.49]",p = .651
+"E4 Grade as a factor (4th = reference), no meaning relation",Spanish,6th vs 4th,"0.41 [0.24, 0.71]",p = .002
+"E4 Grade as a factor (4th = reference), no meaning relation",English,5th vs 4th,"1.33 [0.74, 2.39]",p = .345
+"E4 Grade as a factor (4th = reference), no meaning relation",English,6th vs 4th,"0.61 [0.34, 1.12]",p = .112
