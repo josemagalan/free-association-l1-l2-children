@@ -83,7 +83,7 @@ A rerun in the same environment reproduces the tables byte for byte, with two kn
 
 ## Data protection
 
-Children are identified only by the neutral identifiers of the deposit (P01–P58, assigned at random within grade); original codes and the key stay with the authors. Names of private persons are masked (`[NAME]` in the deposit, `[NOMBRE]` in the coding files); names of public figures and fictional characters are kept. The language models received only cue–response pairs, never information about the child.
+All analyses use the data as deposited in RIUBU (`data/riubu/`). Children are identified only by the deposit's neutral identifiers (P01–P58, assigned at random within grade); the original codes and their key stay with the authors. Names of private persons are masked as `[NAME]` in the deposit; `analysis/00_from_riubu.py` relabels them `[NOMBRE]`, the label used in the coding files, so that every response keeps its codes. Names of public figures and fictional characters are kept. The language models that coded and translated the responses received only cue–response pairs, never information about the child.
 
 ## Licences
 
