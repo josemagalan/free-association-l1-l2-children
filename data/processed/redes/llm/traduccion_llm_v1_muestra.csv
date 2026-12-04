@@ -1,0 +1,201 @@
+pair_id,lang,estimulo,estimulo_otra,respuesta,n_tokens,interpretacion,traduccion,alternativa,confianza,nota,instrucciones,modelo,fecha
+P10c67dba,en,Big,Grande,truck,1,truck,camión,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pafa8f94e,en,Book,Libro,pages,1,page,página,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P42dc049c,en,Born,Nacer,enjoying,1,enjoy,disfrutar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P934a5ee7,en,Class,Clase,room,1,room,aula,sala,media,classroom en el contexto de Class,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pabae6527,en,Clever,Inteligente,flower,1,flower,flor,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5845f98f,en,Clever,Inteligente,most,1,most,más,,media,palabra gramatical,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8a643748,en,Clever,Inteligente,school,1,school,escuela,colegio,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa45360a0,en,Cost,Costar,hard,1,hard,difícil,duro,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P672301d6,en,Cut,Cortar,eat,1,eat,comer,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P890dc2b9,en,Danger,Peligro,bad,1,bad,malo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pcb5f7b0b,en,Danger,Peligro,dog,1,dog,perro,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8fb20d60,en,Day,Día,the,1,the,el,,media,artículo,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P89108d65,en,Decide,Decidir,possible,1,possible,posible,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P4c54d830,en,Deep,Profundo,sea,1,sea,mar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0e69fc6f,en,Drink,Beber,food,1,food,comida,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc74bdef2,en,Drink,Beber,lemonade,1,lemonade,limonada,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc1e9325c,en,Fast,Rápido,horse,1,horse,caballo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P908862e5,en,Feel,Sentir,felt,1,feel,sentir,,media,forma de pasado del estímulo (felt),v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P363a730c,en,Find,Encontrar,keys,1,key,llave,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc9ba45c8,en,Find,Encontrar,pen,1,pen,bolígrafo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P126397ca,en,Fit,Ajustar,armchair,1,armchair,sillón,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf7135352,en,Fit,Ajustar,small,1,small,pequeño,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8cabf466,en,Flat,Plano,home,2,home,casa,hogar,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P282fdc15,en,Full,Lleno,very,1,very,muy,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc6595e87,en,Game,Juego,break,1,break,recreo,descanso,media,break escolar,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb2e9702f,en,Good,Bien,better,5,better,mejor,,alta,comparativo,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P81290478,en,Good,Bien,sport,1,sport,deporte,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P265ee522,en,Green,Verde,tree,3,tree,árbol,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe67f552f,en,Happy,Feliz,jump,1,jump,saltar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P98e1275f,en,Happy,Feliz,smile,2,smile,sonrisa,sonreír,media,nombre o verbo,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P03505fc2,en,Hard,Duro,extreme,1,extreme,extremo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8af8e23d,en,Hate,Odiar,football,1,football,fútbol,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8008c70a,en,Hate,Odiar,hate something,1,hate something,odiar algo,,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb085fe0d,en,Hate,Odiar,you,1,you,tú,te,media,pronombre,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P7b063835,en,Help,Ayudar,danger,1,danger,peligro,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P86915556,en,High,Alto,medium,1,medium,mediano,medio,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc8d21d6b,en,Keep,Mantener,notebook,1,notebook,cuaderno,libreta,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pd36220fc,en,Kind,Especie,children,2,child,niño,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P1b8b2d55,en,Kind,Especie,fly,1,fly,volar,mosca,baja,verbo o insecto,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P31b32dcd,en,Kind,Especie,play,1,play,jugar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb8716ad8,en,Late,Tarde,teacher,1,teacher,profesor,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P711e286d,en,Learn,Aprender,languages,1,language,idioma,lengua,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pee84b731,en,Lesson,Lección,know,1,know,saber,conocer,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P791348d0,en,Lesson,Lección,maths,1,maths,matemáticas,,alta,plural esencial,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5b4632c3,en,Life,Vida,big people,1,big people,mayores,adultos,media,expresión infantil: los mayores,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8969ca00,en,Life,Vida,long,1,long,largo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P3b6f6022,en,Long,Largo,giraffe,1,giraffe,jirafa,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb9d6827f,en,Map,Mapa,GPS,1,GPS,GPS,,alta,sigla igual en las dos lenguas,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P842aba1d,en,Map,Mapa,direction,3,direction,dirección,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe2672db7,en,Map,Mapa,pirate,1,pirate,pirata,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pcd7e5491,en,Map,Mapa,place,2,place,lugar,sitio,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0c5013eb,en,Match,Unir,phone,1,phone,teléfono,móvil,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P116f32fc,en,Mean,Significar,explain,1,explain,explicar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P05d4075e,en,Mode,Modo,machine,1,machine,máquina,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0624a8a9,en,Mode,Modo,videogame,1,videogame,videojuego,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa99afba4,en,Name,Nombre,boy,1,boy,niño,chico,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pcb6bb9be,en,Nice,Agradable,thank you,1,thank you,gracias,,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P39615a33,en,Park,Parque,boys,1,boy,niño,chico,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf21bc44b,en,Peace,Paz,thanks,1,thanks,gracias,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pdef73f62,en,Power,Energía,possible,1,possible,posible,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6fa15115,en,Pull,Tirar,enter,1,enter,entrar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P68e24242,en,Pull,Tirar,hand,1,hand,mano,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pac399a95,en,Read,Leer,library,1,library,biblioteca,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P74665c85,en,See,Ver,tree,1,tree,árbol,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6f77d69c,en,Short,Corto,song,1,song,canción,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P3fe7877e,en,Short,Corto,trousers,3,trousers,pantalón,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P30932997,en,Shy,Tímido,people,1,people,gente,personas,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P530f2936,en,Silly,Tonto,dumb,1,dumb,tonto,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pd3713727,en,Simple,Simple,paint,1,paint,pintura,pintar,baja,nombre o verbo,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5d657cd4,en,Sing,Cantar,disco,1,disco,discoteca,música disco,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P54ce4165,en,Sing,Cantar,kid,1,kid,niño,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe2a7337f,en,Sit,Sentar,don't walk,1,don't walk,no andar,no caminar,media,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P06f47558,en,Small,Pequeño,cereal,1,cereal,cereal,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc5c82e15,en,Small,Pequeño,very,1,very,muy,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pefb071dc,en,Song,Canción,dace,1,dance,bailar,baile,media,posible falta: dace = dance,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pdde7d15b,en,Song,Canción,music,7,music,música,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P67dea7c8,en,Strong,Fuerte,big,2,big,grande,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P49e43eba,en,Swim,Nadar,beach,1,beach,playa,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P1f4c7b45,en,Tear,Lagrima,lauch,1,laugh,reír,risa,media,falta: lauch = laugh,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0422a4ed,en,Think,Pensar,dream,1,dream,soñar,sueño,media,nombre o verbo,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P33e8711a,en,Think,Pensar,painting,1,painting,pintura,cuadro,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb21539a0,en,Think,Pensar,write,1,write,escribir,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P2ae5313f,en,Time,Tiempo,numbers,2,number,número,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pbcd4dd96,en,Time,Tiempo,sun,1,sun,sol,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P70e4ae4c,en,Try,Intentar,intention,1,intention,intención,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P179d22e0,en,Try,Intentar,new things,1,new things,cosas nuevas,,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pba8e6eeb,en,Verb,Verbo,class of english,1,class of english,clase de inglés,,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5213eb88,en,Verb,Verbo,keyword,1,keyword,palabra clave,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P1e8fb9c5,en,Verb,Verbo,letter,1,letter,letra,carta,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6e7cf1dc,en,Verb,Verbo,study,2,study,estudiar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P19cfc0a8,en,Verb,Verbo,super,1,super,súper,,baja,sentido incierto,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pac39dd09,en,Verb,Verbo,to be,4,to be,ser,estar,media,verbo to be,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P69df9735,en,Warm,Caliente,cool,1,cool,fresco,guay,media,sentido de temperatura por el contexto,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pca152ab1,en,Way,Camino,animls,1,animal,animal,,alta,falta: animls = animals,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P037f185d,en,Word,Palabra,job,1,job,trabajo,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5b26ef50,en,Word,Palabra,place,1,place,lugar,sitio,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe664ed8b,en,Year,Año,january,1,January,enero,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P10a8caae,en,Year,Año,months,3,month,mes,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P77336b74,en,Year,Año,party,1,party,fiesta,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P05f3baa7,en,Year,Año,twelve,1,twelve,doce,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0d9c598f,es,Acero,Steel,barra,2,barra,bar,rod,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pd73b0716,es,Acero,Steel,hierra,1,hierro,iron,,alta,falta: hierra = hierro,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P721a3aa2,es,Acero,Steel,hierro,7,hierro,iron,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P60bf25cf,es,Ajustar,Fit,encajar,1,encajar,fit,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P2ab4678c,es,Alto,High,adolescente,1,adolescente,teenager,adolescent,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P664e0d08,es,Aprender,Learn,profe,1,profesor,teacher,,alta,profe = profesor,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6bf040bb,es,Arcilla,Clay,plastilina,3,plastilina,modeling clay,plasticine,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0d9e8572,es,Azul,Blue,amarillo,2,amarillo,yellow,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb5bfca3b,es,Azul,Blue,claro,1,claro,light,clear,media,azul claro = light blue,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8ff271dc,es,Beber,Drink,comer,1,comer,eat,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6e0941cd,es,Caliente,Warm,fuego,3,fuego,fire,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf360fb54,es,Caliente,Warm,té,1,té,tea,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P74be14ac,es,Caminar,Walk,saltar,1,saltar,jump,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Paadcb1a9,es,Camino,Way,corto,5,corto,short,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8f223ecf,es,Camino,Way,pies,1,pie,foot,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf52a82d2,es,Canción,Song,Bad Bunny,1,Bad Bunny,Bad Bunny,,alta,nombre propio,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P2564e6d7,es,Canción,Song,cantar,12,cantar,sing,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa7cb9a61,es,Canción,Song,concierto,1,concierto,concert,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa9a48fa5,es,Canción,Song,guitarra,1,guitarra,guitar,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P90296549,es,Cantar,Sing,micrófono,6,micrófono,microphone,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P304deeeb,es,Clase,Class,profesora,1,profesor,teacher,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P904a9e43,es,Conocer,Know,deconocido,1,desconocido,unknown,stranger,media,falta: deconocido = desconocido,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P733d086c,es,Cortar,Cut,pegar,1,pegar,glue,hit,media,pegar con pegamento o golpear,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P10e21dd9,es,Corto,Short,camino,2,camino,path,road,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf59b02ee,es,Decidir,Decide,persona,1,persona,person,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P86985ed1,es,Decir,Say,escuchar,2,escuchar,listen,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc2835ac5,es,Decir,Say,mal,1,mal,badly,bad,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pd4b7eb7d,es,Divertido,Fun,cansado,1,cansado,tired,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P28bcc5c7,es,Duro,Hard,tortuga,1,tortuga,turtle,tortoise,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P73671d47,es,Energía,Power,cinética,1,cinético,kinetic,,alta,energía cinética,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P94d9118d,es,Energía,Power,no renovable,4,no renovable,nonrenewable,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe0c9a075,es,Estilo,Style,comida,1,comida,food,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6e15d432,es,Extrañar,Miss,amigos,1,amigo,friend,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb23eaae5,es,Extrañar,Miss,mi abuela,1,mi abuela,my grandmother,,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P66d23518,es,Fresco,Cool,Polo Norte,1,Polo Norte,North Pole,,alta,nombre propio,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf0181f6a,es,Golpear,Hit,herida,2,herida,wound,injury,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P303ece5f,es,Golpear,Hit,niño,1,niño,child,boy,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P02b83856,es,Golpear,Hit,persona,1,persona,person,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pace08b7c,es,Golpear,Hit,puños,1,puño,fist,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P2b4eba4e,es,Grande,Big,largo,1,largo,long,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pcc342e39,es,Hecho,Fact,encontrar,1,encontrar,find,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Peb0c9f39,es,Hecho,Fact,medio hecho,1,medio hecho,half done,,media,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa0575989,es,Inteligente,Clever,futuro,1,futuro,future,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa88ed719,es,Inteligente,Clever,sabio,2,sabio,wise,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P4cea96e2,es,Juez,Judge,malo,1,malo,bad,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P95b5e226,es,Largo,Long,sueño,1,sueño,sleep,dream,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5ccb86a8,es,Leer,Read,páginas,4,página,page,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P525a895d,es,Lento,Slow,habilidad,1,habilidad,skill,ability,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P01cc4469,es,Mantener,Keep,alcance,1,alcance,reach,range,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pf36df62a,es,Mapa,Map,Google Maps,1,Google Maps,Google Maps,,alta,nombre propio,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Ped182516,es,Mapa,Map,ciudad,3,ciudad,city,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P23375bd9,es,Mirar,Watch,abajo,1,abajo,down,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P1b4dd2b8,es,Mirar,Watch,ventana,2,ventana,window,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pd3f7ff0b,es,Modo,Mode,fácil,1,fácil,easy,,alta,modo fácil = easy mode,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P212adacb,es,Modo,Mode,lengua,1,lengua,language,tongue,media,asignatura de Lengua,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8a0d7865,es,Modo,Mode,tiempo,1,tiempo,tense,time,media,sentido gramatical (modo y tiempo verbal),v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6ff7ddc9,es,Nacer,Born,fecundar,1,fecundar,fertilize,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P98fdbd49,es,Nadar,Swim,aletas,1,aleta,flipper,fin,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P23f3ded5,es,Palabra,Word,bocadillos,1,bocadillo,speech bubble,sandwich,baja,bocadillo de cómic o comida,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pab13bd4d,es,Palabra,Word,cosa,1,cosa,thing,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P11cd49b5,es,Palabra,Word,cuento,1,cuento,story,tale,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P299197aa,es,Parcela,Plot,hierba,1,hierba,grass,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc42df983,es,Parque,Park,fútbol,1,fútbol,soccer,football,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P752017bb,es,Peligro,Danger,inseguro,1,inseguro,unsafe,insecure,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc5767294,es,Peligro,Danger,matar,1,matar,kill,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe803e4b3,es,Peligro,Danger,pistola,1,pistola,gun,pistol,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb0a3bef5,es,Peligro,Danger,señal de peligro,1,señal de peligro,danger sign,warning sign,alta,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P9119e035,es,Pensar,Think,bombilla,1,bombilla,light bulb,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P3d9085ed,es,Pensar,Think,cerebro,3,cerebro,brain,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P9d27eee2,es,Pensar,Think,historia,1,historia,story,history,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8d11e80c,es,Pequeño,Small,ratón,5,ratón,mouse,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pbe8adab1,es,Permanecer,Stay,a gusto,1,a gusto,comfortable,at ease,media,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P069e176a,es,Permanecer,Stay,casa,2,casa,home,house,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa9c84250,es,Permanecer,Stay,sentar,1,sentar,sit,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P02e26dba,es,Plano,Flat,antes,1,antes,before,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P211c209b,es,Principal,Main,a la vista,1,a la vista,in sight,visible,media,expresión,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa4663714,es,Principal,Main,director,1,director,principal,director,media,"director de colegio; en EE. UU., principal",v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe116f18e,es,Profundo,Deep,ancho,1,ancho,wide,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pbdd7e837,es,Salvaje,Wild,bosque,2,bosque,forest,woods,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pe2d4a690,es,Salvaje,Wild,doméstico,2,doméstico,domestic,tame,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P70120324,es,Sentir,Feel,afecto,1,afecto,affection,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5152eed0,es,Sentir,Feel,corazón,2,corazón,heart,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P832f9fae,es,Sentir,Feel,golpe,1,golpe,hit,blow,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8a504831,es,Significar,Mean,respuesta,1,respuesta,answer,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa0b015d2,es,Simple,Simple,máquina,2,máquina,machine,,alta,máquina simple,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P9301cf17,es,Tacón,Heel,fiesta,4,fiesta,party,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P8976d4bb,es,Tacón,Heel,taco,2,taco,cleat,taco,baja,tacos de las botas de fútbol o la comida,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pb5be52b5,es,Tacón,Heel,zapato,16,zapato,shoe,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pc85aab0b,es,Tarde,Late,fiesta,1,fiesta,party,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P46d44af1,es,Tiempo,Time,soleado,1,soleado,sunny,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P5a49fc89,es,Tiempo,Time,verbal,1,verbal,verbal,,alta,tiempo verbal,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P6567b242,es,Tirar,Pull,canasta,1,canasta,basket,hoop,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P0f754aa1,es,Tonto,Silly,saber,1,saber,know,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P03b54b21,es,Tímido,Shy,callarse,1,callarse,keep quiet,shut up,media,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P9abcc0a3,es,Tímido,Shy,miedo,2,miedo,fear,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa7e1a46b,es,Tímido,Shy,persona,2,persona,person,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa043f007,es,Vaina,Pod,farola,1,farola,streetlight,lamppost,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P153edf5a,es,Vaina,Pod,puesta,1,puesta,set,laying,baja,sentido incierto,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+Pa42e93c0,es,Vergüenza,Shame,atrever,1,atreverse,dare,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06
+P9050100f,es,Último,Last,capitán,1,capitán,captain,,alta,,v1,"Claude (Anthropic), claude-opus-5-5 según el entorno de Cowork",2026-11-06

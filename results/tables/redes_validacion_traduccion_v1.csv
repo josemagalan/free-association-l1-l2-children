@@ -1,0 +1,3 @@
+lang,pares,aceptables,prop,ic_inf,ic_sup,prop_ponderada_respuestas,pares_con_dos_juicios,cumple_criterio
+en,100,98,0.98,0.93,0.994,0.984,100,True
+es,100,95,0.95,0.888,0.978,0.972,100,True
