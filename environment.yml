@@ -1,0 +1,40 @@
+# Environment for the whole pipeline (R + Python), conda-forge.
+#   micromamba create -f environment.yml   (or: conda env create -f environment.yml)
+#   micromamba activate libreasoc
+# Versions pinned where they affect the published numbers: R and lme4/mice as in the RQ1 and RQ3 run;
+# numpy/scipy/pandas/spaCy as in the RQ4 run. RQ2 used Ubuntu's R 4.3.3: see Dockerfile.rq2.
+name: libreasoc
+channels:
+  - conda-forge
+dependencies:
+  # --- R (RQ1, RQ3, tests) ---
+  - r-base=4.5.3
+  - r-lme4=2.0_6
+  - r-matrix=1.7_5
+  - r-mice=3.19.0
+  - r-blme=1.0_8
+  - r-performance=0.20.0
+  - r-dharma=0.5.0
+  - r-mgcv
+  - r-reformulas
+  - r-ggplot2
+  - r-testthat
+  # --- Python ---
+  - python=3.12
+  - openpyxl
+  - tabulate
+  - make
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - pandas==2.3.3
+      - matplotlib==3.11.2
+      - wordfreq==3.1.1
+      - nltk==3.10.4            # + corpora wordnet, omw-1.4, omw-2.0 (python -m nltk.downloader ...)
+      - simplemma==2.0.0
+      - spacy==3.8.18
+      - es_core_news_lg @ https://github.com/explosion/spacy-models/releases/download/es_core_news_lg-3.8.0/es_core_news_lg-3.8.0-py3-none-any.whl
+      - en_core_web_lg @ https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl
+      - es_core_news_md @ https://github.com/explosion/spacy-models/releases/download/es_core_news_md-3.8.0/es_core_news_md-3.8.0-py3-none-any.whl
+      - en_core_web_md @ https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl

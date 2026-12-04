@@ -1,0 +1,96 @@
+concept_id,list,cue_es,cue_en,pos_prevista,problema,nota,cognado,estado,equivalencia,orto_sim,n_problemas,zipf_es,zipf_en,espal_zipf,espal_frq_pm,espal_cat_lema,espal_letras,espal_silabas,espal_vecinos_N,espal_familiaridad,espal_imaginabilidad,espal_concrecion,es_edad_adquisicion,gpt_familiaridad,gpt_concrecion,en_brys_concrecion,en_glasgow_familiaridad,en_glasgow_imaginabilidad,en_glasgow_edad_adquisicion
+L1_01,1,Ajustar,Fit,verbo,en_polisemia;equivalencia_parcial,fit = encajar / en forma / quedar bien; 'ajustar' es una acepción secundaria,no,provisional,no_equivalente,0.143,2,3.79,4.95,3.640994,4.375160,VERB,7,3,6,5.641,3.104,3.014,,6.182,4.713,2.7,6.091,4.677,3.088
+L1_02,1,Costar,Cost,verbo,,,cognado,provisional,buena,0.667,0,3.78,5.24,3.881942,7.619781,VERB,6,2,7,6.178,4.108,3.685,6.32,6.963,4.636,2.5,6.120,3.355,3.250
+L1_03,1,Golpear,Hit,verbo,,,no,provisional,buena,0.0,0,3.91,5.37,4.266953,18.490670,VERB,7,3,4,6.148,5.885,4.701,5.42,6.499,6.026,4.11,6.152,5.588,2.324
+L1_04,1,Tirar,Pull,verbo,es_ambiguedad,'tirar' en España es sobre todo lanzar; pull = tirar de,no,provisional,dudosa,0.0,1,4.37,4.82,4.480942,30.265123,VERB,5,2,9,6.710,5.264,4.318,3.86,6.986,5.800,3.97,5.969,4.424,2.257
+L1_05,1,Nacer,Born,verbo,categoria_distinta,Born es participio/adjetivo; Nacer es infinitivo,no,provisional,no_equivalente,0.0,1,4.15,5.09,4.069823,11.744191,VERB,5,2,10,4.906,,5.255,5.24,6.991,5.618,3.22,6.037,4.258,2.469
+L1_06,1,Sentar,Sit,verbo,,,no,provisional,buena,0.333,0,3.78,4.9,4.010470,10.244013,VERB,6,2,7,6.090,4.932,4.695,3.46,6.852,5.123,4.8,6.677,5.886,1.743
+L1_07,1,Beber,Drink,verbo,en_polisemia,drink también sustantivo (bebida),no,provisional,buena,0.0,1,4.3,4.9,4.897278,78.936613,VERB,5,2,8,6.501,6.191,5.646,2.20,6.989,6.140,4.76,,,
+L1_08,1,Aprender,Learn,verbo,,,no,provisional,buena,0.125,0,4.93,5.17,4.843851,69.799360,VERB,8,3,3,6.653,4.342,4.544,4.54,7.000,2.831,2.2,6.000,3.606,2.714
+L1_09,1,Odiar,Hate,verbo,,,no,provisional,buena,0.0,0,3.76,5.11,3.828520,6.737832,VERB,5,2,3,6.093,4.036,3.530,5.34,6.678,2.581,1.97,6.114,3.314,2.857
+L1_10,1,Caminar,Walk,verbo,en_polisemia,walk también sustantivo (paseo),no,provisional,buena,0.143,1,4.55,5.08,4.717970,52.236034,VERB,7,3,5,6.672,5.185,4.822,2.84,6.999,6.004,4.07,,,
+L1_11,1,Matar,Kill,verbo,,,no,provisional,buena,0.0,0,4.8,5.09,5.315668,206.855991,VERB,5,2,18,5.359,5.820,5.208,4.96,6.924,6.085,3.9,5.344,5.457,2.943
+L1_12,1,Sentir,Feel,verbo,,,no,provisional,buena,0.167,0,4.89,5.67,5.026704,106.341886,VERB,6,2,3,6.042,3.356,2.617,7.28,6.998,2.475,2.28,,,
+L1_13,1,Dejar,Let,verbo,es_ambiguedad;equivalencia_parcial,let = permitir; 'dejar' también abandonar/prestar,no,provisional,buena,0.2,2,5.32,5.6,5.426063,266.724776,VERB,5,2,6,6.318,4.160,4.247,5.50,6.998,3.660,2.26,,,
+L1_14,1,Pensar,Think,verbo,,,no,provisional,buena,0.0,0,5.27,6.08,5.362956,230.651325,VERB,6,2,3,6.469,4.668,3.298,5.72,7.000,2.175,2.41,,,
+L1_15,1,Decir,Say,verbo,,,no,provisional,buena,0.0,0,5.78,5.89,6.017730,1041.670600,VERB,5,2,3,,,,4.39,7.000,3.828,2.58,,,
+L1_16,1,Ver,See,verbo,,,no,provisional,buena,0.333,0,5.95,6.1,6.035448,1085.046071,VERB,3,1,12,6.751,4.046,4.419,2.72,6.998,6.458,3.21,,,
+L1_17,1,Cantar,Sing,verbo,,,no,provisional,buena,0.167,0,4.43,4.54,4.676712,47.502042,VERB,6,2,11,6.042,5.063,5.306,3.22,6.998,4.572,4.34,6.656,5.758,2.000
+L1_18,1,Tacón,Heel,sustantivo,en_polisemia,heel = talón / tacón,no,provisional,buena,0.0,1,3.15,3.84,3.249655,1.776868,NOUN,5,2,7,6.200,6.103,5.540,5.56,5.926,6.996,4.86,5.375,6.314,2.857
+L1_19,1,Sellado,Seal,sustantivo,en_polisemia;categoria_distinta,seal = sello / sellar / foca; 'Sellado' es participio/adjetivo,parcial,provisional,no_equivalente,0.429,2,3.52,4.3,3.619214,4.161157,VERB,7,3,4,,,,,5.429,5.576,4.63,5.035,6.031,3.333
+L1_20,1,Mapa,Map,sustantivo,,,cognado,provisional,buena,0.75,0,4.63,4.76,4.614929,41.203023,NOUN,4,2,24,5.939,6.170,4.827,6.06,6.995,6.940,4.93,,,
+L1_21,1,Especie,Kind,sustantivo,en_polisemia;equivalencia_parcial,kind = tipo / amable; 'Especie' es acepción estrecha,no,provisional,no_equivalente,0.0,2,4.9,5.45,4.831409,67.827944,NOUN,7,3,2,4.609,3.423,3.401,7.72,6.622,4.334,2.07,6.448,3.485,2.594
+L1_22,1,Lección,Lesson,sustantivo,,,cognado,provisional,buena,0.571,0,4.29,4.47,4.502691,31.819343,NOUN,7,2,1,5.332,4.159,4.374,6.52,6.436,3.145,2.79,6.265,5.412,3.029
+L1_23,1,Página,Page,sustantivo,,,cognado,provisional,buena,0.5,0,5.14,5.12,4.451424,28.276415,NOUN,6,3,3,6.600,5.176,6.165,4.72,6.986,6.777,4.9,6.414,6.448,2.636
+L1_24,1,Tejado,Roof,sustantivo,,,no,provisional,buena,0.0,0,3.62,4.55,4.044731,11.084891,NOUN,6,3,7,5.702,6.137,5.580,5.50,6.016,6.998,4.79,5.885,6.531,2.719
+L1_25,1,Día,Day,sustantivo,,,no,provisional,buena,0.333,0,5.96,5.95,5.965380,923.379168,NOUN,3,2,14,5.857,4.712,4.897,3.62,7.000,5.981,3.92,,,
+L1_26,1,Peligro,Danger,sustantivo,,sustantivo situado en el bloque de adjetivos en la hoja EN,no,provisional,buena,0.143,0,4.82,4.59,4.968161,92.931071,NOUN,7,3,3,5.769,4.471,3.802,4.26,6.989,3.052,2.68,6.207,4.765,2.559
+L1_27,1,Juego,Game,sustantivo,en_polisemia,game = juego / partido,no,provisional,buena,0.0,1,5.38,5.72,5.332764,215.161012,NOUN,5,2,5,6.506,5.475,4.713,2.76,6.999,3.688,4.5,6.323,5.394,1.886
+L1_28,1,Palabra,Word,sustantivo,,,no,provisional,buena,0.143,0,5.19,5.26,5.262590,183.058494,NOUN,7,3,0,6.685,5.201,4.228,4.14,7.000,3.699,3.56,6.457,4.457,1.849
+L1_29,1,Libro,Book,sustantivo,en_polisemia,book también verbo (reservar),no,provisional,buena,0.2,1,5.33,5.43,5.204895,160.285616,NOUN,5,2,8,6.857,6.261,6.066,3.32,7.000,6.705,4.9,6.767,6.643,1.909
+L1_30,1,Año,Year,sustantivo,,,no,provisional,buena,0.0,0,5.88,5.96,5.470215,295.267072,NOUN,3,2,10,5.712,3.747,5.480,3.50,7.000,5.805,3.25,,,
+L1_31,1,Vida,Life,sustantivo,,,no,provisional,buena,0.25,0,5.95,5.89,6.041913,1101.318898,NOUN,4,2,16,6.544,4.094,3.822,4.68,7.000,2.886,2.69,6.741,3.061,2.667
+L1_32,1,Arcilla,Clay,sustantivo,baja_familiaridad,sustantivo situado en el bloque de adjetivos en la hoja ES,no,provisional,buena,0.286,1,3.65,4.29,3.453048,2.838233,NOUN,7,3,3,6.241,,4.954,,5.561,6.995,4.93,,,
+L1_33,1,Tonto,Silly,adjetivo,equivalencia_parcial,"silly = tonto/bobo, menos peyorativo",no,provisional,dudosa,0.0,1,4.39,4.39,5.062121,115.377542,ADJECTIVE,5,2,9,6.756,,4.843,3.20,6.852,3.262,2.2,6.192,3.344,2.273
+L1_34,1,Fresco,Cool,adjetivo,en_polisemia;equivalencia_parcial,cool = guay / fresco,no,provisional,dudosa,0.0,2,4.22,5.15,4.396952,24.943165,ADJECTIVE,6,2,5,5.931,4.647,3.395,5.76,6.621,3.565,3.53,6.188,3.514,3.086
+L1_35,1,Lento,Slow,adjetivo,,,no,provisional,buena,0.0,0,4.38,4.85,4.383070,24.158490,ADJECTIVE,5,2,5,,,,4.08,6.953,3.777,3.28,6.323,3.875,2.182
+L1_36,1,Lleno,Full,adjetivo,,,no,provisional,buena,0.0,0,4.82,5.54,4.850366,70.854240,ADJECTIVE,5,2,8,,,,4.52,6.991,5.241,3.59,6.355,5.324,2.057
+L1_37,1,Inteligente,Clever,adjetivo,,,no,provisional,buena,0.182,0,4.68,4.21,4.876225,75.201298,ADJECTIVE,11,5,0,,,,6.06,6.999,2.919,1.79,6.375,3.886,2.771
+L1_38,1,Plano,Flat,adjetivo,en_polisemia,flat = plano / piso,no,provisional,buena,0.4,1,4.54,4.72,4.211059,16.257695,NOUN,5,2,12,4.419,4.717,3.747,7.40,6.040,3.514,4.07,,,
+L1_39,1,Verde,Green,adjetivo,,,no,provisional,buena,0.2,0,4.87,5.13,4.778688,60.074141,ADJECTIVE,5,2,7,,,,2.80,7.000,5.424,4.07,6.720,6.276,2.000
+L1_40,1,Principal,Main,adjetivo,,,no,provisional,buena,0.222,0,5.2,5.24,4.800642,63.189064,ADJECTIVE,9,3,0,,,,7.46,6.991,2.884,2.41,6.353,2.794,3.333
+L1_41,1,Grande,Big,adjetivo,,,no,provisional,buena,0.0,0,5.37,5.67,5.403922,253.467437,ADJECTIVE,6,2,1,,,,4.02,7.000,3.095,3.66,,,
+L1_42,1,Alto,High,adjetivo,es_ambiguedad,'alto' también tall,no,provisional,buena,0.0,1,5.29,5.75,5.299137,199.130289,ADJECTIVE,4,2,13,,,,3.44,6.982,3.419,3.46,6.267,5.471,2.500
+L1_43,1,Último,Last,adjetivo,,,no,provisional,buena,0.167,0,5.35,5.86,5.234221,171.482911,ADJECTIVE,6,3,2,,,,,6.991,3.146,3.04,5.969,3.546,2.429
+L1_44,1,Pequeño,Small,adjetivo,,,no,provisional,buena,0.0,0,5.09,5.51,5.382623,241.336312,ADJECTIVE,7,3,1,,,,3.30,6.999,5.510,3.22,6.697,5.171,1.629
+L1_45,1,Bien,Good,adjetivo,categoria_distinta,Bien es adverbio; Good es adjetivo (bueno),no,provisional,no_equivalente,0.0,1,6.11,6.12,6.691031,4909.432758,ADVERB,4,1,8,6.739,3.703,2.572,2.84,7.000,2.881,1.64,6.656,3.688,1.912
+L1_46,1,Tarde,Late,adjetivo,es_ambiguedad,'tarde' también sustantivo (la tarde),no,provisional,buena,0.4,1,5.43,5.34,5.657092,454.037378,ADVERB,5,2,9,6.616,5.115,3.598,3.64,6.993,5.769,2.6,,,
+L2_01,2,Bucear,Dive,verbo,,,no,provisional,buena,0.167,0,3.0,4.12,3.321107,2.094629,VERB,6,3,3,,,,,5.682,6.046,4.03,5.686,5.118,3.382
+L2_02,2,Nadar,Swim,verbo,,,no,provisional,buena,0.0,0,3.8,4.21,4.397365,24.966943,VERB,5,2,8,6.621,5.840,6.014,3.84,6.989,5.693,4.43,6.406,6.412,2.343
+L2_03,2,Unir,Match,verbo,en_polisemia;equivalencia_parcial,match = cerilla / partido / emparejar; 'Unir' es aproximado,no,provisional,no_equivalente,0.0,2,4.06,5.13,3.902280,7.985099,VERB,4,2,5,6.256,5.061,4.338,,6.267,3.080,4.14,5.774,4.625,3.125
+L2_04,2,Significar,Mean,verbo,en_polisemia,mean = significar / malo / tacaño,no,provisional,dudosa,0.1,1,3.93,5.53,3.893132,7.818652,VERB,10,4,3,6.384,3.102,3.078,,6.952,2.416,2.5,6.065,3.000,2.618
+L2_05,2,Enseñar,Teach,verbo,,,no,provisional,buena,0.143,0,4.36,4.67,4.372050,23.553231,VERB,7,3,5,6.161,,4.142,4.30,6.999,3.160,3.15,6.138,3.548,2.515
+L2_06,2,Cortar,Cut,verbo,,,no,provisional,buena,0.333,0,4.37,5.24,4.518964,33.034184,VERB,6,2,7,5.696,5.705,4.336,4.04,6.977,6.021,4.55,6.133,6.125,2.000
+L2_07,2,Intentar,Try,verbo,,,no,provisional,buena,0.125,0,4.68,5.5,4.748854,56.085915,VERB,8,3,4,6.098,3.866,3.434,6.42,6.986,2.766,2.22,,,
+L2_08,2,Decidir,Decide,verbo,,,cognado,provisional,buena,0.714,0,4.48,4.78,4.462892,29.032989,VERB,7,3,3,6.201,3.291,4.043,,6.993,2.916,1.92,,,
+L2_09,2,Ayudar,Help,verbo,,,no,provisional,buena,0.0,0,5.06,5.75,5.211088,162.587762,VERB,6,3,5,6.448,4.880,3.711,4.54,7.000,3.074,2.56,6.063,3.849,2.000
+L2_10,2,Permanecer,Stay,verbo,equivalencia_parcial;baja_familiaridad,stay = quedarse; 'permanecer' es formal y poco frecuente para niños,no,provisional,dudosa,0.1,2,4.29,5.33,4.377713,23.862345,VERB,10,4,3,4.304,3.491,3.194,7.49,6.091,2.747,2.15,6.094,2.943,2.400
+L2_11,2,Leer,Read,verbo,,,no,provisional,buena,0.25,0,5.15,5.54,4.883983,76.556647,VERB,4,2,8,6.655,5.413,5.856,4.10,6.999,5.096,3.56,6.571,5.882,2.029
+L2_12,2,Extrañar,Miss,verbo,en_polisemia,miss = echar de menos / fallar / señorita,no,provisional,dudosa,0.0,1,3.91,5.22,3.939657,8.702763,VERB,8,3,3,5.428,3.613,4.117,,6.677,2.620,2.54,,,
+L2_13,2,Mantener,Keep,verbo,equivalencia_parcial,keep = guardar / seguir; 'mantener' es una acepción,no,provisional,buena,0.25,1,5.03,5.66,4.892507,78.074118,VERB,8,3,1,4.805,2.363,2.321,6.78,6.963,3.223,2.37,,,
+L2_14,2,Conocer,Know,verbo,equivalencia_parcial,know = saber / conocer,no,provisional,buena,0.286,1,5.13,6.1,4.910006,81.284154,VERB,7,3,3,5.853,3.249,3.314,5.40,6.995,2.815,1.68,6.625,2.469,2.233
+L2_15,2,Encontrar,Find,verbo,,,no,provisional,buena,0.111,0,5.22,5.76,5.381848,240.906146,VERB,9,3,1,6.379,4.148,3.826,4.62,6.997,3.615,2.63,,,
+L2_16,2,Mirar,Watch,verbo,en_polisemia,watch = mirar / reloj,no,provisional,buena,0.0,1,4.74,5.34,4.880326,75.914640,VERB,5,2,12,6.655,5.118,4.690,2.52,6.999,5.558,4.61,6.419,6.188,2.636
+L2_17,2,Vaina,Pod,sustantivo,baja_familiaridad,'vaina' poco familiar; también uso coloquial en algunas variedades,no,provisional,buena,0.0,1,3.88,3.71,3.274303,1.880627,NOUN,5,2,2,3.617,4.324,5.127,,4.695,4.168,4.63,,,
+L2_18,2,Acero,Steel,sustantivo,,,no,provisional,buena,0.2,0,4.31,4.71,4.321421,20.961424,NOUN,5,3,11,5.108,4.886,6.221,7.92,6.128,6.993,4.87,5.455,5.794,4.294
+L2_19,2,Lagrima,Tear,sustantivo,en_polisemia,tear = lágrima / romper (homógrafo),no,provisional,dudosa,0.143,1,2.69,4.35,3.525955,3.357027,NOUN,7,3,1,5.501,6.205,6.448,3.86,6.905,6.317,4.56,,,
+L2_20,2,Verbo,Verb,sustantivo,,,cognado,provisional,buena,0.8,0,3.95,3.72,3.146358,1.400743,NOUN,5,2,6,5.524,3.289,4.274,7.92,6.729,2.374,2.85,5.500,2.531,3.667
+L2_21,2,Parcela,Plot,sustantivo,en_polisemia;equivalencia_parcial,plot = trama / parcela / tramar,no,provisional,no_equivalente,0.143,2,3.58,4.58,3.236786,1.724989,NOUN,7,3,3,5.477,5.570,5.411,,5.316,6.905,3.14,5.258,3.290,3.849
+L2_22,2,Vergüenza,Shame,sustantivo,,,no,provisional,buena,0.111,0,4.64,4.55,4.672143,47.004865,NOUN,9,3,1,6.143,3.714,3.459,5.00,6.971,2.567,2.24,5.647,3.412,4.118
+L2_23,2,Canción,Song,sustantivo,,,no,provisional,buena,0.143,0,5.06,5.26,4.942056,87.509677,NOUN,7,2,2,6.166,5.341,5.281,3.40,6.997,5.062,4.46,6.667,4.906,2.088
+L2_24,2,Parque,Park,sustantivo,en_polisemia,park = parque / aparcar,cognado,provisional,buena,0.5,1,4.85,5.16,4.639834,43.634868,NOUN,6,2,3,6.311,6.557,6.057,2.90,6.998,6.953,4.74,6.222,6.207,2.156
+L2_25,2,Juez,Judge,sustantivo,en_polisemia,judge también verbo (juzgar),parcial,provisional,buena,0.4,1,4.83,4.95,4.793013,62.088789,NOUN,4,1,2,5.381,5.963,6.008,8.44,6.953,6.019,3.75,5.219,5.441,3.857
+L2_26,2,Estilo,Style,sustantivo,,,cognado,provisional,buena,0.5,0,5.07,5.11,4.793149,62.108244,NOUN,6,3,7,4.995,3.272,3.118,8.76,6.731,2.742,2.67,6.000,4.257,4.286
+L2_27,2,Paz,Peace,sustantivo,,,parcial,provisional,buena,0.4,0,5.28,5.02,5.275225,188.462595,NOUN,3,1,16,6.274,3.695,4.566,5.54,7.000,1.691,1.62,5.875,4.000,3.543
+L2_28,2,Clase,Class,sustantivo,,,cognado,provisional,buena,0.8,0,5.31,5.36,5.387904,244.289113,NOUN,5,2,5,6.698,,3.738,3.84,6.998,3.218,3.85,6.030,4.886,2.514
+L2_29,2,Camino,Way,sustantivo,en_polisemia;equivalencia_parcial,way = camino / manera,no,provisional,buena,0.167,2,5.28,6.01,5.511103,324.416789,NOUN,6,3,9,5.974,6.101,4.753,4.50,6.995,5.436,2.34,,,
+L2_30,2,Modo,Mode,sustantivo,,,cognado,provisional,buena,0.75,0,5.19,4.63,5.147663,140.495800,NOUN,4,2,27,5.568,2.368,2.481,7.08,6.314,2.872,2.46,4.219,2.636,4.882
+L2_31,2,Nombre,Name,sustantivo,en_polisemia,name también verbo (nombrar),parcial,provisional,buena,0.5,1,5.61,5.61,5.730534,537.692851,NOUN,6,2,6,6.862,3.368,4.229,3.00,7.000,2.984,3.5,6.688,3.743,1.529
+L2_32,2,Energía,Power,sustantivo,equivalencia_parcial,power = poder / potencia; 'Energía' = energy,no,provisional,no_equivalente,0.143,1,5.03,5.52,4.910364,81.351165,NOUN,7,4,1,5.927,2.726,3.264,7.72,6.999,2.562,2.04,5.774,3.818,3.412
+L2_33,2,Hecho,Fact,sustantivo,es_ambiguedad,'hecho' también participio de hacer,no,provisional,buena,0.2,1,5.79,5.41,5.935013,861.020173,VERB,5,2,7,5.655,2.500,2.171,6.96,6.993,4.946,2.72,6.394,2.515,3.515
+L2_34,2,Tiempo,Time,sustantivo,en_polisemia,time = tiempo / vez / hora; 'tiempo' también meteorológico,no,provisional,buena,0.5,1,5.97,6.29,6.109811,1287.689025,NOUN,6,2,0,6.330,3.269,3.291,5.04,7.000,2.927,3.07,6.690,2.968,2.424
+L2_35,2,Tímido,Shy,adjetivo,,,no,provisional,buena,0.0,0,3.54,4.16,4.012390,10.289407,ADJECTIVE,6,3,2,,,,6.96,6.618,2.545,2.52,6.000,4.353,2.600
+L2_36,2,Caliente,Warm,adjetivo,equivalencia_parcial,warm = templado / cálido; 'caliente' = hot,no,provisional,no_equivalente,0.125,1,4.59,4.71,4.881893,76.189168,ADJECTIVE,8,3,4,,,,3.18,6.995,4.822,3.56,6.576,4.714,2.147
+L2_37,2,Salvaje,Wild,adjetivo,,,no,provisional,buena,0.143,0,4.2,4.8,4.478111,30.068414,ADJECTIVE,7,3,2,6.065,5.432,4.213,6.70,6.041,3.558,2.41,5.656,4.571,2.971
+L2_38,2,Divertido,Fun,adjetivo,categoria_distinta,fun es sobre todo sustantivo; 'divertido' adjetivo (funny),no,provisional,no_equivalente,0.0,1,4.58,5.3,5.079569,120.107211,VERB,9,4,2,,,,4.40,6.997,3.039,1.97,6.419,5.303,1.794
+L2_39,2,Agradable,Nice,adjetivo,equivalencia_parcial,nice = bonito / simpático / agradable,no,provisional,dudosa,0.111,1,4.42,5.37,4.870622,74.237207,ADJECTIVE,9,4,1,,,,7.48,6.924,2.814,2.18,6.333,3.765,2.088
+L2_40,2,Corto,Short,adjetivo,,,no,provisional,buena,0.4,0,4.74,5.33,4.555597,35.941590,ADJECTIVE,5,2,22,,,,5.02,6.436,5.649,3.61,6.214,4.774,2.406
+L2_41,2,Rápido,Fast,adjetivo,,,no,provisional,buena,0.167,0,5.0,5.13,5.524829,334.833733,ADJECTIVE,6,3,1,6.286,4.730,4.659,3.70,6.995,3.550,3.32,6.235,4.882,2.177
+L2_42,2,Profundo,Deep,adjetivo,,,no,provisional,buena,0.0,0,4.51,5.05,4.595546,39.404538,ADJECTIVE,8,3,1,,,,7.66,6.561,2.124,3.38,6.273,4.600,2.914
+L2_43,2,Malo,Bad,adjetivo,,,no,provisional,buena,0.25,0,5.03,5.53,5.323485,210.612921,ADJECTIVE,4,2,32,,,,3.36,6.998,2.699,1.68,6.471,3.600,1.588
+L2_44,2,Duro,Hard,adjetivo,en_polisemia,hard = duro / difícil,no,provisional,buena,0.25,1,4.81,5.53,5.147650,140.491477,ADJECTIVE,4,2,15,5.856,5.245,3.980,5.76,6.963,5.500,3.76,6.700,4.406,2.125
+L2_45,2,Azul,Blue,adjetivo,,,no,provisional,buena,0.25,0,4.83,5.13,4.862039,72.784585,ADJECTIVE,4,2,2,,,,2.78,7.000,5.750,3.76,6.758,6.471,1.882
+L2_46,2,Feliz,Happy,adjetivo,,,no,provisional,buena,0.0,0,5.12,5.35,5.453012,283.799571,ADJECTIVE,5,2,4,,,,4.38,7.000,2.889,2.56,6.600,4.500,1.939
+L2_47,2,Simple,Simple,adjetivo,,,cognado,provisional,buena,1.0,0,4.96,5.08,4.898181,79.100897,ADJECTIVE,6,2,2,,,,7.68,6.977,2.535,1.62,6.500,2.606,3.226
+L2_48,2,Fuerte,Strong,adjetivo,,,no,provisional,buena,0.0,0,5.24,5.22,5.327650,212.642701,ADJECTIVE,6,2,4,6.596,4.720,3.872,4.34,6.993,3.216,3.14,6.515,5.086,2.485
+L2_49,2,Largo,Long,adjetivo,,,no,provisional,buena,0.4,0,5.3,5.81,5.104611,127.236300,ADJECTIVE,5,2,9,,,,5.26,6.977,4.040,3.18,6.364,4.294,2.059

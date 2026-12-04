@@ -1,0 +1,28 @@
+# --- Never in this repository ---------------------------------------------------------------
+# Private material of the authors (raw sheets, keys, SWOW-derived anchor files)
+data/raw/
+data/interim/
+data/private/
+# SWOW (CC BY-NC-ND 3.0): download manually, do not redistribute
+data/external/swow/*
+!data/external/swow/README.md
+# SWOW-derived intermediate files (rebuilt by `make networks`)
+data/processed/redes/pares_swow*.csv
+data/processed/redes/rq3_respuestas.csv
+data/processed/redes/vecinos_forma_candidatos.csv
+# Fitted models (rebuilt by the R scripts)
+data/processed/**/*.rds
+# Pilot templates written by 04_precode.py (not used in the article)
+coding/pilot/
+
+# --- Environments and caches ----------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*
+*.log
