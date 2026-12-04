@@ -1,0 +1,8 @@
+Cues,Age-of-acquisition norm (raters),Cues with ratings,AoA OR [95% CI],Cognate OR (Holm p),Frequency OR (Holm p),Grade OR,ΔAIC
+All (95),"Spanish (Alonso et al., 2015; Spanish adults)",84 (11 imputed),"0.36 [0.24, 0.53]",6.47 (.003),1.55 (.059),6.08,—
+All (95),"English, US (Kuperman et al., 2012; US adults)",95,"0.27 [0.17, 0.43]",7.89 (< .001),1.09 (.679),6.26,—
+All (95),"English, UK (Glasgow Norms; UK adults)",73 (22 imputed),"0.26 [0.17, 0.41]",8.50 (< .001),1.23 (.324),6.17,—
+Common (45),Spanish (Spanish adults),45,"0.34 [0.20, 0.56]",3.58 (.143),1.77 (.059),5.99,+35.7
+Common (45),"English, US (US adults)",45,"0.31 [0.18, 0.54]",6.13 (.042),1.38 (.453),6.17,+35.9
+Common (45),"English, UK (UK adults)",45,"0.37 [0.22, 0.63]",4.38 (.141),1.56 (.205),6.15,+39.0
+Common (45),"English as L2 (Rodríguez-Cuadrado et al., 2023; Spanish adult learners)",45,"0.16 [0.11, 0.24]",0.63 (.353),0.72 (.206),6.08,0

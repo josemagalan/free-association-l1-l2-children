@@ -1,0 +1,25 @@
+Analysis,Type,Grade,AoA,Concreteness,Frequency,Cognate,Other
+A1 (main; 20 imputations),SAP,6.08 (< .001),0.36 (< .001),1.35 (.143),1.55 (.059),6.47 (.003),—
+S1 Complete cases (84 items),SAP,6.52 (< .001),0.36 (< .001),1.42 (.195),1.36 (.195),6.72 (.006),—
+S2 Cognate binary,SAP,6.12 (< .001),0.36 (< .001),1.34 (.158),1.51 (.089),4.39 (.015),—
+S3 Orthographic similarity instead of cognate,SAP,6.11 (< .001),0.34 (< .001),1.33 (.160),1.42 (.160),1.97 (< .001) ‡,—
+S4 + familiarity,SAP,6.02 (< .001),0.45 (.003),1.52 (.135),1.33 (.167),4.61 (.037),"Familiarity, GPT 1.63 (.135)"
+S5 Grade as factor,SAP,F = 53.6 (< .001),0.37 (< .001),1.33 (.151),1.65 (.019),6.69 (.003),—
+S6 Per response slot,SAP,14.71 (< .001),0.26 (< .001),1.26 (.430),2.44 (.003),19.96 (.001),—
+S7 Good-equivalence pairs only (77),SAP,6.66 (< .001),0.22 (< .001),1.40 (.251),1.22 (.353),9.30 (< .001),—
+"PH1a Cognate, grade only",Post hoc,6.31 (< .001),—,—,—,1.69 (.410),—
+"PH1b Cognate, grade + AoA",Post hoc,6.22 (< .001),0.30 (< .001),—,—,3.88 (.013),—
+"PH2 Without verb, class, simple",Post hoc,6.15 (< .001),0.36 (< .001),1.46 (.094),1.76 (.011),2.93 (.094),—
+PH3 + English AoA (Glasgow; 66 items),Post hoc,6.04 (< .001),0.64 (.267),1.08 (1.000),1.06 (1.000),7.94 (.002),"Age of acquisition, English Glasgow 0.37 (.004)"
+PH4 [NAME] = no response,Post hoc,6.09 (< .001),0.37 (< .001),1.35 (.144),1.50 (.090),5.98 (.006),—
+PH7-K1 US English AoA (Kuperman),Post hoc,6.26 (< .001),0.27 (< .001),1.34 (.273),1.09 (.679),7.89 (< .001),—
+"PH7-G1 UK English AoA (Glasgow, imputed)",Post hoc,6.17 (< .001),0.26 (< .001),1.33 (.290),1.23 (.324),8.50 (< .001),—
+"PH7-G2 Glasgow, complete cases (73 items)",Post hoc,5.69 (< .001),0.27 (< .001),1.12 (1.000),1.11 (1.000),8.12 (< .001),—
+"PH7-K2 Kuperman, without verb, class, simple",Post hoc,6.32 (< .001),0.29 (< .001),1.47 (.097),1.25 (.309),3.51 (.097),—
+"PH7-K3 Cognate, grade + Kuperman AoA",Post hoc,6.16 (< .001),0.25 (< .001),—,—,8.62 (< .001),—
+PH7-K5 Spanish + Kuperman AoA (84 items),Post hoc,6.56 (< .001),0.60 (.105),1.27 (.477),0.98 (.925),8.95 (< .001),"Age of acquisition, English US 0.36 (.003)"
+PH7b-L1 Learner AoA (47 items),Post hoc,5.77 (< .001),0.16 (< .001),1.30 (.132),0.74 (.237),0.60 (.283),—
+"PH7b-L4 Learner AoA, without simple (46 items)",Post hoc,6.08 (< .001),0.15 (< .001),1.35 (.045),0.69 (.056),0.33 (.056),—
+PH7b-L3a Learner + Kuperman AoA (47 items),Post hoc,5.78 (< .001),0.16 (< .001),1.29 (.279),0.74 (.354),0.62 (.739),"Age of acquisition, English US 0.98 (.935)"
+PH7b-L3b Learner + Spanish AoA (45 items),Post hoc,6.12 (< .001),0.12 (< .001),1.42 (.104),0.67 (.141),0.45 (.286),"Age of acquisition, Spanish 1.45 (.286)"
+"PH7b-L5 Learner AoA, imputed (95 items)",Post hoc,6.20 (< .001),0.17 (< .001),1.45 (.060),0.78 (.590),1.35 (.590),—

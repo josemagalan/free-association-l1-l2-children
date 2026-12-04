@@ -1,0 +1,11 @@
+"optimizador","curso_c","aoa_z","conc_z","freq_z","cognado_num","loglik","avisos"
+"bobyqa",1.87452,-1.0145,0.351844,0.308491,1.9047,-1020.28,""
+"Nelder_Mead",1.88968,-1.02511,0.350541,0.306355,1.92559,-1020.26,"Model failed to converge with max|grad| = 0.113224 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting.; Model is nearly unidentifiable: very large eigenvalue
+ - Rescale variables?"
+"nlminbwrap",1.87453,-1.0145,0.351837,0.308485,1.90468,-1020.28,""
+"nloptwrap.NLOPT_LN_NELDERMEAD",1.8876,-1.02061,0.353381,0.308083,1.91375,-1020.26,"Model failed to converge with max|grad| = 0.117062 (tol = 0.002, component 1)
+  See ?lme4::convergence and ?lme4::troubleshooting.; Model is nearly unidentifiable: very large eigenvalue
+ - Rescale variables?; Model is nearly unidentifiable: large eigenvalue ratio
+ - Rescale variables?"
+"nloptwrap.NLOPT_LN_BOBYQA",1.87453,-1.01447,0.351873,0.308486,1.90478,-1020.28,""

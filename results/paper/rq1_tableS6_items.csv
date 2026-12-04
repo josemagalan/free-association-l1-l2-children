@@ -1,0 +1,21 @@
+Than predicted,English cue,Spanish cue,Item intercept (logit),Raw English access,Equivalence,Cognate
+More accessible,Verb,Verbo,+3.72,0.96,good,yes
+More accessible,Nice,Agradable,+2.49,0.79,doubtful,no
+More accessible,Time,Tiempo,+2.13,0.96,good,no
+More accessible,Power,Energía,+2.06,0.75,non-equivalent,no
+More accessible,Kind,Especie,+1.90,0.67,non-equivalent,no
+More accessible,Short,Corto,+1.87,0.96,good,no
+More accessible,Slow,Lento,+1.83,0.93,good,no
+More accessible,Danger,Peligro,+1.72,0.77,good,no
+More accessible,Long,Largo,+1.65,0.96,good,no
+More accessible,Swim,Nadar,+1.64,0.93,good,no
+Less accessible,Main,Principal,-1.74,0.13,good,no
+Less accessible,Deep,Profundo,-1.75,0.14,good,no
+Less accessible,Find,Encontrar,-1.80,0.43,good,no
+Less accessible,Heel,Tacón,-1.91,0.10,good,no
+Less accessible,Tear,Lagrima,-1.97,0.18,doubtful,no
+Less accessible,Clay,Arcilla,-2.03,0.03,good,no
+Less accessible,Warm,Caliente,-2.23,0.57,non-equivalent,no
+Less accessible,Way,Camino,-2.27,0.25,good,no
+Less accessible,High,Alto,-2.33,0.50,good,no
+Less accessible,Full,Lleno,-2.78,0.30,good,no

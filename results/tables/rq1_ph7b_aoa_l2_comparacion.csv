@@ -1,0 +1,16 @@
+"norma","n_items","aic","loglik","or_edad_adq","avisos","valor","delta_aic"
+"ES",45,1121.99,-546.995,0.338114,"",NA,35.7255
+"Glasgow",45,1125.22,-548.608,0.36934,"",NA,38.951
+"Kuperman",45,1122.14,-547.072,0.30635,"",NA,35.8788
+"L2_RC2022",45,1086.26,-529.132,0.160646,"",NA,0
+"rho_L2_Kuperman",47,NA,NA,NA,NA,0.71125,NA
+"rho_L2_Glasgow",47,NA,NA,NA,NA,0.731273,NA
+"rho_L2_ES",45,NA,NA,NA,NA,0.732639,NA
+"rho_L2_cognado",47,NA,NA,NA,NA,0.0132667,NA
+"rho_L2_freq_en",47,NA,NA,NA,NA,-0.599827,NA
+"rho_L2_concrecion",47,NA,NA,NA,NA,0.00636096,NA
+"rho_L2_tasa_acceso_en",47,NA,NA,NA,NA,-0.81592,NA
+"media_kuperman_cubiertos",47,NA,NA,NA,NA,5.14596,NA
+"media_kuperman_no_cubiertos",48,NA,NA,NA,NA,5.01146,NA
+"tasa_acceso_en_cubiertos",47,NA,NA,NA,NA,0.651418,NA
+"tasa_acceso_en_no_cubiertos",48,NA,NA,NA,NA,0.583681,NA

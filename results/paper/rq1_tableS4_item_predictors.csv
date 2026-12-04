@@ -1,0 +1,11 @@
+Variable,Source / scale,Items,Mean (SD),Range
+"Age of acquisition, Spanish",Alonso et al. (2015); 1–11 scale,84,4.98 (1.66),2.20–8.76
+Concreteness,"Brysbaert et al. (2014), English word; 1–5",95,3.25 (0.98),1.62–4.93
+"Frequency, English","wordfreq 3.1.1, Zipf",95,5.16 (0.56),3.71–6.29
+"Frequency, Spanish","wordfreq 3.1.1, Zipf (joint model)",95,4.71 (0.70),2.69–6.11
+Cognate status,"Team coding: 0 no, 0.5 partial, 1 cognate",95,0.14 (0.33),0.00–1.00
+Orthographic similarity,1 − normalized Levenshtein (S3),95,0.21 (0.23),0.00–1.00
+Familiarity,"GPT-4o estimates, Martínez et al. (S4)",95,6.77 (0.44),4.70–7.00
+"Age of acquisition, English UK","Glasgow Norms, UK adults; 1–7 (imputation; PH3, PH7)",73,2.63 (0.71),1.53–4.88
+"Age of acquisition, English US","Kuperman et al. (2012), US adults; years (PH7)",95,5.08 (1.48),2.72–9.68
+"Age of acquisition, English as L2","Rodríguez-Cuadrado et al. (2023), Spanish adult learners; years (PH7b)",47,8.28 (1.73),5.30–11.81

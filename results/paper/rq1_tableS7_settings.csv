@@ -1,0 +1,13 @@
+Setting,Value
+Unit,Child × concept; 2752 English and 2758 Spanish observations
+Response,"Non-empty and not coded as uninterpretable, invented derivation of the cue or word of the other language (final coding, D-052); [NAME], repetitions and misspellings count"
+Access / second response,≥ 1 response / both responses given access
+Model,"Logistic GLMM, lme4 glmer, bobyqa; random effects selected on imputation 1 with a pre-specified fallback rule"
+"Random effects, A1",(1 + grade | concept) + (1 | child)
+"Random effects, A2",(1 + English | concept) + (1 + English | child) (English as a 0/1 dummy)
+"Random effects, A3 (English; joint)",(1 | concept) + (1 | child); (0 + Spanish | concept) + (0 + English | concept) + (0 + Spanish | child) + (0 + English | child)
+Imputation,"mice PMM, m = 20, 20 iterations, item level; includes item access rates; seed 20261106"
+Inference,Wald tests pooled with Rubin's rules; LRT in complete cases; Holm over 5 focal predictors
+"Linearity check (PH6, post hoc)","mgcv GAM, ML, complete cases (84 items); thin-plate smooths (k = 5) of age of acquisition, concreteness and frequency, one at a time and jointly, and a frequency smooth per grade; random intercepts for concept and child and an uncorrelated random grade slope by concept; compared with the same model with linear terms (edf, AIC)"
+"Alternative AoA norms (PH7, PH7b, post hoc)","A1 refitted with the Spanish norm replaced by English US (Kuperman et al., 2012; 95 items), English UK (Glasgow; imputed with the A1 imputation model, m = 20) or English-as-L2 ratings by Spanish adult learners (Rodríguez-Cuadrado et al., 2023; complete cases, 47 items); same predictors, controls, random effects and Holm correction; norms compared by AIC on the 45 items with all four norms (same random-effect structure)"
+Software,R version 4.5.3; lme4 2.0.6; mice 3.19.0; blme 1.0.8; DHARMa 0.5.0; mgcv 1.9.4 (PH6)

@@ -1,0 +1,6 @@
+Interaction,b (logit) [95% CI],p,Holm p
+Grade × age of acquisition (ES),"-0.10 [-0.31, +0.11]",.342,.528
+Grade × concreteness,"-0.20 [-0.39, -0.02]",.031,.092
+Grade × word frequency,"+0.33 [+0.14, +0.51]",< .001,.002
+Grade × cognate,"-0.31 [-0.86, +0.24]",.264,.528
+"Grade × word frequency, with English US AoA (PH7-K4, post hoc)","+0.33 [+0.15, +0.52]",< .001,—
