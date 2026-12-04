@@ -1,0 +1,13 @@
+{
+ "n_pares": 4745,
+ "n_unanimes": 3717,
+ "n_no_unanimes": 1028,
+ "no_unan_patron_validacion": 148,
+ "no_unan_revision": 869,
+ "no_unan_revision_tercero": 50,
+ "no_unan_solo_regla_genericas": 11,
+ "unan_patron_validacion": 151,
+ "n_resp_nombre": 54,
+ "rq3_ninos": 6256,
+ "rq3_ninos_fuera_final": 2
+}

@@ -1,0 +1,3 @@
+Model,Concept intercept variance,Child intercept variance,Reduction in concept variance,Marginal R² (latent),Conditional R² (latent)
+Grade only,4.18,0.87,—,0.20,0.70
+Main model (grade + item predictors + controls),2.18,0.87,48%,0.37,0.68

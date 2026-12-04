@@ -1,0 +1,10 @@
+Question,Estimate,Final coding (main analysis),Preliminary automatic flags
+RQ1,"Access in English: Grade (per grade), OR [95% CI] (Holm p)","6.08 [4.22, 8.77] (< .001)","6.04 [4.20, 8.68] (< .001)"
+RQ1,"Access in English: Age of acquisition, Spanish (per SD), OR [95% CI] (Holm p)","0.36 [0.24, 0.53] (< .001)","0.37 [0.25, 0.54] (< .001)"
+RQ1,"Access in English: Concreteness (per SD), OR [95% CI] (Holm p)","1.35 [0.90, 2.00] (.143)","1.35 [0.91, 2.01] (.139)"
+RQ1,"Access in English: Word frequency (per SD), OR [95% CI] (Holm p)","1.55 [1.04, 2.31] (.059)","1.59 [1.06, 2.37] (.048)"
+RQ1,"Access in English: Cognate (yes vs no), OR [95% CI] (Holm p)","6.47 [2.10, 19.89] (.003)","6.53 [2.12, 20.09] (.003)"
+RQ4,RSA Spanish ~ English [95% CI],"0.55 [0.48, 0.62]","0.56 [0.49, 0.63]"
+RQ4,Responses analysed (Spanish / English),4735 / 2549,4601 / 2459
+RQ4,"Grade 6 − grade 4, equalized RSA (permutation p)",0.14 (.036),0.17 (.016)
+RQ4,Concept alignment: concreteness b [95% CI] (Holm p),"−0.059 [−0.085, −0.034] (< .001)","−0.064 [−0.091, −0.038] (< .001)"

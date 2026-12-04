@@ -1,0 +1,5 @@
+Question,Unit of analysis,Cue pairs,n (English / Spanish),Non-equivalent pairs
+RQ1 Access,Child × cue observation,95,"2,752 / 2,758 observations",Kept; equivalence as covariate; sensitivity analysis with good-equivalence pairs only (English model)
+RQ2 Relation type,Response,95,"2,878 / 5,329 responses (no meaning relation, form relation); 7,523 related responses in total (paradigmatic vs. syntagmatic)",Kept; sensitivity analysis with good-equivalence pairs only (post hoc)
+RQ3 L1 mediation,Response (children and held-out adults),81,"Children 2,206 / 4,050; adults 2,746 / 1,858 responses",Excluded; also pairs whose cues are missing from either network; sensitivity analysis with good-equivalence pairs only
+RQ4 Conceptual organization,Concept profile pooled over children,85,"2,549 / 4,735 responses",Excluded; sensitivity analysis with good-equivalence pairs only

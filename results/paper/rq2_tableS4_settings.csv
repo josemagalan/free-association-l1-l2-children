@@ -1,0 +1,10 @@
+Setting,Value
+Unit,"Response (first and second responses), excluding uninterpretable responses, invented derivations of the cue and words of the other language"
+Outcomes,A1 no meaning relation vs. paradigmatic or syntagmatic; A2 paradigmatic vs. syntagmatic (related responses); A3 any form relation vs. none
+Model,"Binomial GLMM, lme4 glmer (Laplace approximation), bobyqa optimizer (maxfun 2e5)"
+Fixed effects,Language (Spanish reference) × grade (centred at grade 5) + intended category of the cue (noun reference)
+Random effects,"(1 + English | concept) + (1 + English | child); fallback rule: separate language variances, then intercepts only; the same structure in sensitivity analyses"
+Tests,Likelihood-ratio tests (ML): language (additive vs. without language) and language × grade (full vs. additive); Holm across A1–A3
+Effect sizes,"Conditional OR with Wald 95% CI; observed proportions; model-based marginal probabilities by simulation of new children and concepts (20,000 draws, seed 20261202)"
+Exploratory (post hoc),E1 language × English response rate of the concept; E2 language × polysemy of the English cue; E3 form subtypes; E4 grade as a factor (E3–E4 random intercepts only)
+Software,R 4.3.3; lme4 1.1-35.1; Matrix 1.6-5

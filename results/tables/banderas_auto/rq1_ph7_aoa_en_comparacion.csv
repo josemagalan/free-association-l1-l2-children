@@ -1,0 +1,10 @@
+"norma","n_items","aic","loglik","or_edad_adq","avisos","delta_aic","valor"
+"ES",66,1646.82,-809.408,0.37061,"",11.5931,NA
+"Glasgow",66,1639.33,-805.663,0.275458,"",4.10323,NA
+"Kuperman",66,1635.22,-803.611,0.236193,"",0,NA
+"rho_ES_Kuperman",84,NA,NA,NA,NA,NA,0.662675
+"rho_Glasgow_Kuperman",73,NA,NA,NA,NA,NA,0.900211
+"rho_ES_Glasgow",66,NA,NA,NA,NA,NA,0.731436
+"rho_Kuperman_cognado",95,NA,NA,NA,NA,NA,0.373939
+"rho_Kuperman_concrecion",95,NA,NA,NA,NA,NA,-0.0847269
+"rho_Kuperman_freq_en",95,NA,NA,NA,NA,NA,-0.445724

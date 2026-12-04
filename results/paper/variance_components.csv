@@ -1,0 +1,29 @@
+Question,Model,Grouping factor,Random effect,Variance,SD or correlation
+RQ1,Access to an English association (main model),Concept,Intercept,2.181,1.48
+,,Concept,Grade,0.276,0.52
+,,Concept,"Correlation: Intercept, Grade",,0.24
+,,Child,Intercept,0.869,0.93
+RQ2,No meaning relation,Concept,Intercept,0.998,1.00
+,,Concept,English,1.096,1.05
+,,Concept,"Correlation: Intercept, English",,-0.34
+,,Child,Intercept,0.550,0.74
+,,Child,English,0.279,0.53
+,,Child,"Correlation: Intercept, English",,-0.35
+,Paradigmatic vs. syntagmatic (related responses),Concept,Intercept,0.934,0.97
+,,Concept,English,1.390,1.18
+,,Concept,"Correlation: Intercept, English",,0.09
+,,Child,Intercept,0.720,0.85
+,,Child,English,0.354,0.59
+,,Child,"Correlation: Intercept, English",,-0.39
+,Any form relation,Concept,Intercept,0.966,0.98
+,,Concept,English,0.726,0.85
+,,Concept,"Correlation: Intercept, English",,-0.42
+,,Child,Intercept,0.789,0.89
+,,Child,English,0.334,0.58
+,,Child,"Correlation: Intercept, English",,-0.59
+RQ3,"Cross-network difference (anchor design, main model)",Participant (child or adult),Intercept,0.007,0.09
+,,Concept,Intercept,0.131,0.36
+,,Concept,Language,0.422,0.65
+,,Concept,Group (children vs. adults),0.121,0.35
+,,Concept,Language × group,0.417,0.65
+,,Residual,,2.145,1.46

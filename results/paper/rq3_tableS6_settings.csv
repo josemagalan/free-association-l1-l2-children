@@ -1,0 +1,11 @@
+Setting,Value
+Reference networks,"SWOW-EN18 and SWOW-RP22; participants split 80/20 by a hash of their identifier (seed 20261117); networks rebuilt from the 80% part (R1–R3, all official cues); PPMI vectors"
+Closeness,"Percentile of the cue–word cosine among all network nodes (ties at mid-rank), logit scale clipped at 0.005 and 0.995"
+Anchor responses,First and second responses of held-out adults to our cues; translated with the same rules as the children's responses (reused when the pair was already translated)
+A1 model,"Linear mixed model of the cross-network difference: language (EN +0.5 / ES −0.5) × group (children +0.5 / adults −0.5) + (1 | participant) + uncorrelated concept intercept and slopes of language, group and language × group; ML; best of three optimizers. The amended plan also had a random slope of language by child; its variance was estimated at zero (singular fit), so it was dropped (D-043)"
+A2 model,Logistic GLMM of being a direct associate in long format (own vs. other network): network × language × group + (1 | response token) + (1 | participant) + uncorrelated concept slopes
+Tests,"Likelihood-ratio tests (ML), checking that the reduced model does not have a higher likelihood; Holm over A1 and A2; Wald 95% CI"
+Grade (children only),Language × grade in the A1 model restricted to children
+A3 (exploratory),"Per-concept difference in differences of logit closeness to the Spanish orthographic neighbour; t test across concepts; random-word placebo (500 replications, post hoc)"
+Second split (S11),Same pipeline with another seed (S11-20261117)
+Software,"R 4.5.3; lme4 2.0-6; Matrix 1.7-5; Python (pandas, numpy, scipy) for the networks"
