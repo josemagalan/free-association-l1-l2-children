@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below."
+title: "Children's word associations in L1 Spanish and L2 English: data and code"
+type: dataset
+authors:
+  - family-names: Suárez-Coalla
+    given-names: Paz
+    affiliation: "Language Psychology Laboratory, Department of Psychology, University of Oviedo, Oviedo, Spain"
+    orcid: "https://orcid.org/0000-0001-9772-2680"
+  - family-names: Esteban Saster
+    given-names: Cristina
+    affiliation: "Departamento de Ingeniería de Organización, Escuela Politécnica Superior, Universidad de Burgos, Burgos, Spain"
+    orcid: "https://orcid.org/0009-0000-8750-2043"
+  - family-names: Pérez-Litago
+    given-names: Uxue
+    affiliation: "Language Psychology Laboratory, Department of Psychology, University of Oviedo, Oviedo, Spain"
+    orcid: "https://orcid.org/0000-0002-8317-8159"
+  - family-names: Galán
+    given-names: José Manuel
+    affiliation: "Departamento de Ingeniería de Organización, Escuela Politécnica Superior, Universidad de Burgos, Burgos, Spain"
+    orcid: "https://orcid.org/0000-0003-3360-7602"
+repository-code: "https://github.com/<owner>/free-association-l1-l2-children"
+license: MIT
+keywords:
+  - word association
+  - second language
+  - bilingual children
+  - primary school
+  - Spanish
+  - English
+version: 1.0.0
