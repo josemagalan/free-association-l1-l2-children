@@ -19,7 +19,7 @@ authors:
     given-names: José Manuel
     affiliation: "Departamento de Ingeniería de Organización, Escuela Politécnica Superior, Universidad de Burgos, Burgos, Spain"
     orcid: "https://orcid.org/0000-0003-3360-7602"
-repository-code: "https://github.com/<owner>/free-association-l1-l2-children"
+repository-code: "https://github.com/josemagalan/free-association-l1-l2-children"
 license: MIT
 keywords:
   - word association
