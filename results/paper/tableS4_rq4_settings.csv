@@ -1,0 +1,13 @@
+Item,Setting
+Children / concepts,58 children (grades 4-6); 85 concept pairs with good or doubtful equivalence (10 non-equivalent excluded)
+Responses,"Non-empty responses; excluded masked names, uninterpretable responses, invented derivations of the cue and words of the other language (final coding, D-052)"
+Word vectors (main),"spaCy 3.8.18, es_core_news_lg 3.8.0 (fastText, OSCAR + Wikipedia; GPL-3.0) and en_core_web_lg 3.8.0 (OSCAR, Wikipedia, OpenSubtitles, WMT News; MIT)"
+Word vectors (sensitivity),PPMI rows of SWOW-EN18 v1.0 and SWOW-RP22 v1.0 (R123); spaCy md 3.8.0
+Concept profile,Mean of unit-normalized response vectors; cosine between profiles
+RSA,Spearman correlation of upper triangles (3570 pairs)
+A1 inference,"Jackknife over children; restricted Mantel test, 5000 permutations within list × cue category"
+A2 equalization,"Responses per (language, concept) subsampled to the minimum across grades; 100 subsamples (estimate), 10 (permutations)"
+A2 inference,1000 permutations of grade within list group; child bootstrap stratified by grade × group (500); jackknife (conservative)
+A3 model,"OLS, HC3 SE; permutation of each predictor (5000; Wald statistic); Holm over 4 terms"
+Seeds,"20261106 (+1, +2, +3 for derived streams); results identical across runs and PYTHONHASHSEED values"
+Software,"Python 3.12.16, spacy 3.8.18, numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, matplotlib 3.11.2"

@@ -1,0 +1,10 @@
+comparacion,curso,rsa,ic_inf,ic_sup,fiab_es,fiab_en,rsa_corregida,respuestas_es,respuestas_en,rsa_igualada,rsa_igualada_p025,rsa_igualada_p975,p_mantel
+ninos_ES~ninos_EN,todos,0.549,0.468,0.631,0.911,0.794,0.646,4601.0,2459.0,,,,0.0005
+ninos_ES~estimulos_ES,todos,0.472,,,,,,,,,,,
+ninos_EN~estimulos_EN,todos,0.331,,,,,,,,,,,
+estimulos_ES~estimulos_EN,—,0.336,,,,,,,,,,,
+"spaCy~SWOW (ES, niños)",todos,0.74,,,,,,,,,,,
+"spaCy~SWOW (EN, niños)",todos,0.681,,,,,,,,,,,
+ninos_ES~ninos_EN,4,0.216,0.099,0.333,0.72,0.553,0.342,1415.0,448.0,0.214,0.2,0.226,
+ninos_ES~ninos_EN,5,0.38,0.217,0.543,0.754,0.586,0.572,1603.0,925.0,0.321,0.253,0.389,
+ninos_ES~ninos_EN,6,0.521,0.406,0.636,0.79,0.692,0.705,1583.0,1086.0,0.352,0.28,0.422,

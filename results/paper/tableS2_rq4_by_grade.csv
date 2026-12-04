@@ -1,0 +1,4 @@
+Grade,Spanish responses,English responses,RSA raw,Reliability ES / EN (split-half),"RSA raw, disattenuated",RSA equalized,95% CI (bootstrap)
+4th,1448,461,0.19,0.70 / 0.41,0.35,0.19,"[0.07, 0.24]"
+5th,1654,962,0.37,0.75 / 0.57,0.57,0.27,"[0.19, 0.34]"
+6th,1633,1126,0.52,0.77 / 0.63,0.75,0.33,"[0.21, 0.41]"

@@ -1,0 +1,4 @@
+Analysis,Estimate,Value,95% CI,Test
+A1 Shared organization,"RSA, Spanish ~ English (85 concepts, 3570 pairs)",0.55,"[0.48, 0.62] (jackknife)",restricted Mantel p < .001
+A2 Change with grade,"T = RSA(6th) − RSA(4th), equalized responses",0.14,"[0.03, 0.28] (bootstrap)",permutation p = .036
+A3 Concept alignment,Concreteness (per SD) in OLS model,-0.059,"[-0.085, -0.034] (HC3)","permutation p, Holm < .001"

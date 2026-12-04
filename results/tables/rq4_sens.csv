@@ -1,0 +1,12 @@
+sensibilidad,analisis,estimacion,ic_inf,ic_sup,detalle
+S1_swow,A1,0.4794,0.3842,0.5745,
+S1_swow,A2 (6º−4º),0.0338,-0.1233,0.1909,4º/5º/6º = 0.254/0.208/0.288
+S1_swow,A3 orto_sim,-0.0295,-0.0598,0.0008,p_perm=0.0639
+S1_swow,A3 concrecion,-0.0553,-0.0904,-0.0203,p_perm=0.0010
+S1_swow,A3 equiv_dudosa,0.0014,-0.1129,0.1158,p_perm=0.9790
+S1_swow,A3 pos_sustantivo,0.0075,-0.0789,0.0939,p_perm=0.0669
+S1_swow,A3 pos_adjetivo,-0.0831,-0.1594,-0.0068,p_perm=0.0669
+S1_swow,A3 log_n_en,0.0705,0.0398,0.1013,
+S1_swow,A3 log_n_es,0.0010,-0.0355,0.0375,
+S3_solo_buenas,A1,0.5479,0.4742,0.6216,
+S3_solo_buenas,A2 (6º−4º),0.1453,-0.0394,0.3300,4º/5º/6º = 0.209/0.313/0.355

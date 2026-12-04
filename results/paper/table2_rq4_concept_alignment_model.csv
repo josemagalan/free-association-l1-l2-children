@@ -1,0 +1,8 @@
+Predictor,b,95% CI (HC3),Permutation p,Holm p
+"Orthographic similarity (cognate status), per SD",-0.026,"[-0.049, -0.004]",.022,.067
+"Concreteness, per SD",-0.059,"[-0.085, -0.034]",< .001,< .001
+Doubtful translation equivalence (vs good),-0.047,"[-0.172, 0.077]",.462,.462
+Noun (vs verb),-0.061,"[-0.128, 0.006]",".053 (joint, 2 df)",".106 (joint, 2 df)"
+Adjective (vs verb),-0.059,"[-0.121, 0.002]",".053 (joint, 2 df)",".106 (joint, 2 df)"
+"log number of English responses, per SD (covariate)",0.042,"[0.011, 0.073]",—,—
+"log number of Spanish responses, per SD (covariate)",-0.026,"[-0.053, 0.000]",—,—

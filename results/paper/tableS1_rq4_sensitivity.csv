@@ -1,0 +1,18 @@
+Analysis,Variant,Status,Estimate,95% CI,Notes
+A1,Main (spaCy lg),SAP,0.55,"[0.48, 0.62]",
+A1,S1: SWOW space,SAP,0.48,"[0.38, 0.57]",
+A1,S3: good-equivalence pairs only (77),SAP,0.55,"[0.47, 0.62]",
+A1,"Partial RSA controlling cue-word matrices (ES, EN)",post hoc,0.52,,
+A1,Reference: cue-word matrices ES ~ EN (same space),post hoc,0.56,,
+A1,Without responses that are other cues of the set,post hoc,0.43,,excluded 15.7% of responses
+A1,Without generic 'person/persona/gente' responses,post hoc,0.52,,excluded 2.3%
+A2,Main (spaCy lg): T,SAP,0.14,"[0.03, 0.28] bootstrap; [-0.03, 0.32] jackknife",permutation p = .036; 69 of 85 concepts in equalization
+A2,S1: SWOW space,SAP,0.03,"[-0.12, 0.19] jackknife",4th/5th/6th = 0.254/0.208/0.288
+A2,S3: good-equivalence pairs only,SAP,0.15,"[-0.04, 0.33] jackknife",4th/5th/6th = 0.209/0.313/0.355
+A2,First responses only,post hoc,0.07,,permutation p = .311; 4th/5th/6th = 0.236/0.265/0.302
+A2,Without generic 'person' responses,post hoc,0.07,,permutation p = .268; 4th/5th/6th = 0.228/0.267/0.299
+A3 (concreteness b),S1: SWOW space,SAP,-0.055,"[-0.090, -0.020]",permutation p = .001
+A3 (concreteness b),Main model (spaCy lg),SAP,-0.059,"[-0.085, -0.034]",permutation p < .001; n = 85
+A3 (concreteness b),Alignment minus null (English responses shuffled across concepts),post hoc,-0.075,"[-0.108, -0.041]",permutation p < .001; n = 85
+A3 (concreteness b),+ valence extremity and arousal (GPT-4o estimates),post hoc,-0.061,"[-0.086, -0.037]",permutation p < .001; n = 84
+A3 (concreteness b),Concepts with ≥ 5 English responses,post hoc,-0.055,"[-0.083, -0.028]",permutation p < .001; n = 83
