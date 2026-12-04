@@ -1,0 +1,19 @@
+file,variable,data_type,allowed_values_or_format,description,unit
+free_association.csv,trial_id,text,T followed by four digits,Neutral unique identifier for the participant-cue trial.,trial
+free_association.csv,participant_id,text,P followed by two digits,Neutral participant identifier; the mapping to original identifiers is not deposited.,participant
+free_association.csv,grade,integer,4; 5; 6,Primary-school grade attended by the participant.,school grade
+free_association.csv,sex,categorical,boy; girl,Sex recorded in the source data.,category
+free_association.csv,language,categorical,Spanish; English,Language of the cue and of the requested responses.,category
+free_association.csv,list,integer,1; 2,Cue list to which the cue belongs; each participant answered one list in each language.,list
+free_association.csv,concept_id,text,L followed by the list number; underscore; two digits (e.g. L1_01),Identifier of the Spanish-English cue pair; links to cues.csv.,concept
+free_association.csv,cue,text,word,Cue word as presented to the participant (Spanish or English form of the concept).,word
+free_association.csv,response_count,integer,0; 1; 2,Number of non-empty responses in the trial.,responses
+free_association.csv,response_1,text,free text or empty,First response slot as transcribed; empty if no response was written. [NAME] replaces names of private persons.,response
+free_association.csv,response_2,text,free text or empty,Second response slot as transcribed; empty if no response was written. [NAME] replaces names of private persons.,response
+free_association.csv,response_1_nonword,logical,TRUE; FALSE; empty,TRUE if the transcribers marked response_1 as a non-existent word; empty if response_1 is empty.,flag
+free_association.csv,response_2_nonword,logical,TRUE; FALSE; empty,TRUE if the transcribers marked response_2 as a non-existent word; empty if response_2 is empty.,flag
+cues.csv,concept_id,text,L followed by the list number; underscore; two digits (e.g. L1_01),Identifier of the Spanish-English cue pair.,concept
+cues.csv,list,integer,1; 2,Cue list to which the pair belongs.,list
+cues.csv,cue_spanish,text,word,Spanish cue as presented.,word
+cues.csv,cue_english,text,word,English cue as presented.,word
+cues.csv,intended_pos,categorical,verb; noun; adjective,Intended part of speech of the cue pair.,category
