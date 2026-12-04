@@ -1,0 +1,3 @@
+Network,Participants,Held-out (20%),Held-out per cue (median),Held-out responses (R1-R2),Unique cue-response pairs,Reconstruction r
+SWOW-EN18,83864,16874,20.0,3770,2404,0.9969
+SWOW-RP22,63224,12661,14.0,2293,1639,1.0000

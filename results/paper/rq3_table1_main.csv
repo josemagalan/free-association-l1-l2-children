@@ -1,0 +1,10 @@
+Analysis,Contrast,Estimate [95% CI],p,Scale
+A1 (graded closeness),"Language effect, children (other − own network)","-0.22 [-0.40, -0.04]",,logit
+,"Language effect, held-out adults","-0.14 [-0.32, 0.04]",,logit
+,Difference (children − adults) in cross-network asymmetry,"-0.08 [-0.27, 0.10]",.391 (Holm .391),logit
+A2 (direct associates),Network × language × group,"0.400 [-0.003, 0.803]",.067 (Holm .134),log-odds
+,  own network only: language × group,"-0.76 [-0.94, -0.57]",< .001,log-odds
+,  other network only: language × group,"-0.52 [-0.70, -0.34]",< .001,log-odds
+"A3 (form route, exploratory)",Difference in differences per concept (9 concepts),"0.38 [0.04, 0.73]",.033,logit
+,  only responses that are not adult direct associates,"-0.10 [-0.91, 0.71]",.785,logit
+Grade (children only),Language effect × grade,"-0.04 [-0.14, 0.06]",.402,logit

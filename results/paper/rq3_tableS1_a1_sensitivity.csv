@@ -1,0 +1,11 @@
+A1 sensitivity analysis,Children − adults [95% CI],p
+Main analysis,"-0.08 [-0.27, 0.10]",.391
+Without translations matching a cue of the other language,"-0.07 [-0.27, 0.13]",.507
+Without uncertain translations (both groups),"-0.13 [-0.32, 0.06]",.189
+Only good translation equivalents,"-0.03 [-0.22, 0.16]",.743
+First response only,"-0.20 [-0.44, 0.04]",.110
+Percentile difference (no logit),"-0.004 [-0.026, 0.018]",.708
+Without responses that are task cues,"-0.09 [-0.28, 0.09]",.329
+Without pairs with zero cosine,"-0.06 [-0.23, 0.10]",.434
+Without Peninsular-specific words,"-0.07 [-0.25, 0.11]",.462
+Second random split of SWOW participants (other seed),"0.02 [-0.15, 0.20]",.796

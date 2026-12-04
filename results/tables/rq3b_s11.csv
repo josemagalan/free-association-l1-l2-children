@@ -1,0 +1,8 @@
+"analisis","termino","estimacion","ee","ic_inf","ic_sup","chisq","p","n","nota"
+"S11 A1-ancla","lengua:grupo_c",0.023004,0.0889089,-0.151257,0.197265,0.0667679,0.796102,10653,""
+"S11 A1-ancla","B1 ninos",-0.246358,0.0810481,-0.405212,-0.0875036,NA,NA,10653,""
+"S11 A1-ancla","B1 adultos",-0.269362,0.0834619,-0.432947,-0.105777,NA,NA,10653,""
+"S11 A2-ancla","red:lengua:grupo_c",0.180829,0.222873,-0.256003,0.61766,0.599916,0.43861,10653,""
+"S11 A2-ancla","red:lengua",-0.840065,0.161779,-1.15715,-0.522977,NA,NA,10653,""
+"S11 A3-ancla por concepto (principal)","DiD por concepto",0.502003,0.207656,0.0231471,0.980859,NA,0.0420154,1269,"Wilcoxon p = 0.033; positivos 8 de 9"
+"S11 A3-ancla por concepto, solo respuestas que no son asociaciones adultas directas","DiD por concepto",0.0174759,0.20621,-0.458045,0.492996,NA,0.934544,555,"Wilcoxon p = 0.813; positivos 4 de 9"

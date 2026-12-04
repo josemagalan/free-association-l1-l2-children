@@ -1,0 +1,5 @@
+Group,Response language,Responses,Own-network associate,Other-network associate (translated),Change (log-odds),Ratio other/own
+Adults (held-out),English,2746,0.793,0.503,-1.33,0.635
+Adults (held-out),Spanish,1858,0.688,0.542,-0.62,0.787
+Children,English,2206,0.562,0.456,-0.43,0.811
+Children,Spanish,4050,0.561,0.555,-0.03,0.989

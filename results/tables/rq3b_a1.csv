@@ -1,0 +1,4 @@
+"termino","estimacion","ee","ic_inf","ic_sup","chisq","p","reducido_mejor","analisis","n","n_ninos","n_adultos","conceptos","efectos_aleatorios","nota","ic_perfil_inf","ic_perfil_sup","p_holm"
+"lengua:grupo_c",-0.0815916,0.0948934,-0.267583,0.104399,0.734579,0.391403,0,"A1-ancla",10860,6256,4604,81,"(1 | participante) + (1 + lengua + grupo_c + lengua:grupo_c || concept_id)",NA,-0.269804,0.107069,0.391403
+"B1 ninos",-0.220704,0.0911107,-0.399281,-0.0421269,NA,NA,NA,"A1-ancla",10860,6256,4604,81,"(1 | participante) + (1 + lengua + grupo_c + lengua:grupo_c || concept_id)",NA,NA,NA,NA
+"B1 adultos",-0.139112,0.0924934,-0.320399,0.0421748,NA,NA,NA,"A1-ancla",10860,6256,4604,81,"(1 | participante) + (1 + lengua + grupo_c + lengua:grupo_c || concept_id)",NA,NA,NA,NA

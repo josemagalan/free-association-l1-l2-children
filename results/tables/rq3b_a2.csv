@@ -1,0 +1,3 @@
+"termino","estimacion","ee","ic_inf","ic_sup","chisq","p","reducido_mejor","analisis","n","efectos_aleatorios","nota","p_holm"
+"red:lengua:grupo_c",0.399902,0.205788,-0.00344155,0.803246,3.35746,0.0669011,0,"A2-ancla",10860,"(1 | token) + (1 | participante) + (1 + red + lengua + red:lengua + red:lengua:grupo_c || concept_id)","",0.133802
+"red:lengua",-1.00294,0.144159,-1.28549,-0.720386,NA,NA,NA,"A2-ancla",10860,"(1 | token) + (1 | participante) + (1 + red + lengua + red:lengua + red:lengua:grupo_c || concept_id)","",NA

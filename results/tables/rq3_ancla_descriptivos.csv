@@ -1,0 +1,5 @@
+grupo,lang,respuestas,participantes,conceptos,pct_propia,pct_otra,ventaja_logit,arista,arista_otra,prop_cero,prop_revisar
+adultos,en,2746,1182,81,0.9335,0.8828,-0.5101,0.7932,0.5033,0.0586,0.1165
+adultos,es,1858,958,81,0.937,0.9137,-0.3621,0.6884,0.542,0.035,0.0823
+ninos,en,2206,58,80,0.8916,0.8666,-0.1778,0.5617,0.4556,0.0703,0.0594
+ninos,es,4050,58,81,0.905,0.9063,-0.0082,0.5612,0.5548,0.0435,0.0605

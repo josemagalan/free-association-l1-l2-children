@@ -1,0 +1,7 @@
+"grp","var1","var2","vcov","sdcor"
+"participante","(Intercept)",NA,0.00735877,0.0857833
+"concept_id","(Intercept)",NA,0.13138,0.362464
+"concept_id.1","lengua",NA,0.421919,0.649553
+"concept_id.2","grupo_c",NA,0.120848,0.347632
+"concept_id.3","lengua:grupo_c",NA,0.417221,0.645927
+"Residual",NA,NA,2.14475,1.4645
